@@ -16,7 +16,7 @@ author_profile: false
 
 <div class="content-wrapper" markdown="1">
 
-**Laatst bijgewerkt: 6 september 2026**
+**Laatst bijgewerkt: 29 december 2026**
 
 Ik hecht veel waarde aan de privacy van de bezoekers van mijn website, markeijbaard.nl. In dit privacybeleid leg ik uit welke gegevens ik verzamel en voor welk doel.
 
@@ -49,7 +49,11 @@ U heeft het recht om uw persoonsgegevens in te zien, te corrigeren of te laten v
 Deze website plaatst geen cookies. Daarom ziet u ook geen cookiemelding: er valt niets te kiezen. De statistieken hierboven werken zonder cookies en zonder herkenningsnummer op uw apparaat.
 
 ### Contactformulier
-Vult u het contactformulier in, dan worden uw naam, e-mailadres en bericht verstuurd naar mijn eigen automatiseringsomgeving (n8n), die ze als e-mail bij mij aflevert. Ik gebruik deze gegevens uitsluitend om uw bericht te beantwoorden en bewaar ze niet langer dan daarvoor nodig is. Om spam tegen te gaan gebruikt het formulier Cloudflare Turnstile; die controle verwerkt technische kenmerken van uw browser, maar vraagt u niet om puzzels op te lossen en plaatst geen trackingcookies.
+Vult u het contactformulier in, dan worden uw naam, e-mailadres en bericht verstuurd naar programma's op mijn eigen server, waar ik ze lees en bewaar. Tijdelijk staat er ook een kopie bij Notion, een extern bedrijf in de Verenigde Staten.
+
+Ik gebruik deze gegevens uitsluitend om uw bericht te beantwoorden. Uiterlijk een jaar nadat het is afgehandeld, verwijder ik uw bericht. In versleutelde back-ups kan het daarna nog ongeveer een jaar staan; een kopie daarvan staat in iCloud van Apple. U kunt mij altijd vragen om uw bericht eerder te verwijderen.
+
+Om spam tegen te gaan gebruikt het formulier Cloudflare Turnstile; die controle verwerkt technische kenmerken van uw browser, maar vraagt u niet om puzzels op te lossen en plaatst geen trackingcookies.
 
 ### Lettertypen en externe scripts
 De site laadt lettertypen van Google Fonts en op sommige pagina's hulpscripts van jsDelivr, bijvoorbeeld voor de zoekfunctie en voor diagrammen. Daarbij wordt uw IP-adres technisch doorgegeven aan die dienst om het bestand te kunnen leveren; er worden geen gegevens over uw bezoek mee gedeeld.
