@@ -31,7 +31,8 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Vast op 24.04: op 26.04 laat commonmarker 0.23 zich niet bouwen met Ruby 3.2.
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
     steps:
