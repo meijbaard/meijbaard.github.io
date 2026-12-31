@@ -39,6 +39,7 @@ Heeft u een vraag of opmerking? Vul dan onderstaand formulier in en ik neem zo s
   <div>
     <button id="submit-button" type="submit" class="btn btn--primary">Verzenden</button>
   </div>
+  <p id="form-fout" role="alert" hidden>Het verzenden lukte niet. Uw bericht staat hierboven nog. Probeer het zo nog eens.</p>
 </form>
 
 <!-- CLOUDFLARE TURNSTILE SCRIPT -->
@@ -47,6 +48,7 @@ Heeft u een vraag of opmerking? Vul dan onderstaand formulier in en ik neem zo s
 <script>
   // Dit script zorgt voor een naadloze verzending en doorverwijzing naar de bedankpagina
   const form = document.getElementById('contact-form');
+  const foutmelding = document.getElementById('form-fout');
   document.getElementById('form-loaded-at').value = Date.now();
 
   form.addEventListener("submit", function(e) {
@@ -66,15 +68,21 @@ Heeft u een vraag of opmerking? Vul dan onderstaand formulier in en ik neem zo s
     submitButton.disabled = true;
     submitButton.innerText = "Bezig met verzenden...";
 
+    foutmelding.hidden = true;
+
     fetch(form.action, {
-      method: form.method,
+      method: 'POST',
       body: data,
     }).then(response => {
-      // Ongeacht het antwoord, stuur door naar de bedankpagina voor een soepele ervaring
+      // Alleen bedanken als het bericht echt is aangenomen
+      if (!response.ok) throw new Error(response.status);
       window.location.href = "/bedankt/";
-    }).catch(error => {
-      // Ook bij een fout, stuur door om de gebruiker niet te laten hangen
-      window.location.href = "/bedankt/";
+    }).catch(() => {
+      foutmelding.hidden = false;
+      submitButton.disabled = false;
+      submitButton.innerText = "Opnieuw verzenden";
+      // Een Turnstile-token geldt maar één keer
+      if (window.turnstile) window.turnstile.reset();
     });
   });
 </script>
