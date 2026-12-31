@@ -16,7 +16,7 @@ author_profile: false
 
 <div class="content-wrapper" markdown="1">
 
-**Laatst bijgewerkt: 29 december 2026**
+**Laatst bijgewerkt: 31 december 2026**
 
 Ik hecht veel waarde aan de privacy van de bezoekers van mijn website, markeijbaard.nl. In dit privacybeleid leg ik uit welke gegevens ik verzamel en voor welk doel.
 
@@ -54,6 +54,9 @@ Vult u het contactformulier in, dan worden uw naam, e-mailadres en bericht verst
 Ik gebruik deze gegevens uitsluitend om uw bericht te beantwoorden. Uiterlijk een jaar nadat het is afgehandeld, verwijder ik uw bericht. In versleutelde back-ups kan het daarna nog ongeveer een jaar staan; een kopie daarvan staat in iCloud van Apple. U kunt mij altijd vragen om uw bericht eerder te verwijderen.
 
 Om spam tegen te gaan gebruikt het formulier Cloudflare Turnstile; die controle verwerkt technische kenmerken van uw browser, maar vraagt u niet om puzzels op te lossen en plaatst geen trackingcookies.
+
+### Hosting
+De website staat op een server die ik huur bij TransIP. Die server legt van elk bezoek het IP-adres, het tijdstip en de opgevraagde pagina vast, om storingen en misbruik op te sporen. Adressen die de server aanvallen, meld ik bij AbuseIPDB. De statistieken en berichten uit het contactformulier staan op mijn eigen server.
 
 ### Lettertypen en externe scripts
 De site laadt lettertypen van Google Fonts en op sommige pagina's hulpscripts van jsDelivr, bijvoorbeeld voor de zoekfunctie en voor diagrammen. Daarbij wordt uw IP-adres technisch doorgegeven aan die dienst om het bestand te kunnen leveren; er worden geen gegevens over uw bezoek mee gedeeld.
