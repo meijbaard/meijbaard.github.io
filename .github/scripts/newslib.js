@@ -7,6 +7,8 @@
  *  - TWEE-LAAGS NAAMFILTER:
  *      Laag 1: naam in titel/beschrijving  -> match: "meta"
  *      Laag 2: naam in de artikelpagina    -> match: "body" (met cache)
+ *      Laag 3: Google Nieuws vindt het artikel op de exacte naam
+ *               (voor betaalmuren)          -> match: "search"
  *      Niet te verifiëren (paywall, onopgeloste Google-link) -> nooit
  *               publiceren, maar naar het reviewbestand
  *  - Naamgenoten (excludeNames) tellen niet als vermelding
@@ -96,6 +98,44 @@ function metaText(article) {
 
 function metaMatch(article, matcher) {
   return matcher.test(metaText(article));
+}
+
+/**
+ * Laag 3: wat zegt de zoekindex van Google Nieuws? Google doorzoekt ook
+ * tekst achter een betaalmuur. We zoeken op de exacte naam (confirmNames),
+ * bij dezelfde bron en rond de publicatiedatum. Alleen voor bronnen in
+ * searchTrustedSources: bij sommige kranten (zoals baarnschecourant.nl) telt
+ * Google ook teasers naast het artikel mee, en dan zegt een treffer niets. Vindt Google het artikel ook
+ * op een naamgenoot, of mislukt een zoekopdracht, dan telt het niet.
+ */
+async function searchConfirms(article, cfg) {
+  const names = cfg.confirmNames || [];
+  const site = article.source_id || "";
+  const time = new Date(article.pubDate).getTime();
+  if (!names.length || isNaN(time)) return false;
+  if (!(cfg.searchTrustedSources || []).includes(site)) return false;
+  const key = getDedupKey(article.title);
+  const day = (offset) =>
+    new Date(time + offset * 86400000).toISOString().slice(0, 10);
+  const found = async (name) => {
+    const q = `"${name}" site:${site} after:${day(-4)} before:${day(5)}`;
+    const items = await fetchFeedItems(
+      "https://news.google.com/rss/search?hl=nl&gl=NL&ceid=NL:nl&q=" +
+        encodeURIComponent(q)
+    );
+    return items.some((i) => getDedupKey(normalizeItem(i, "").title) === key);
+  };
+  try {
+    let hit = false;
+    for (const name of names) hit = hit || (await found(name));
+    if (!hit) return false;
+    for (const name of cfg.excludeNames || []) {
+      if (await found(name)) return false;
+    }
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 /**
@@ -460,7 +500,7 @@ function validateArticles(articles, { requireMatch = false } = {}) {
     if (a.pubDate && isNaN(new Date(a.pubDate))) {
       errors.push(`Item ${i}: ongeldige pubDate "${a.pubDate}".`);
     }
-    if (requireMatch && !["meta", "body", "archive"].includes(a.match)) {
+    if (requireMatch && !["meta", "body", "search", "archive"].includes(a.match)) {
       errors.push(`Item ${i} ("${a.title}"): geen geldige "match"-herkomst.`);
     }
     const key = getDedupKey(a.title || "");
@@ -532,6 +572,7 @@ module.exports = {
   buildNameMatcher,
   metaMatch,
   articleCheck,
+  searchConfirms,
   pageText,
   isGoogleNewsLink,
   mergeList,

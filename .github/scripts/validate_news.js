@@ -7,7 +7,7 @@
  *  - verplichte velden aanwezig (title, link, pubDate, source_id)
  *  - geldige ISO-datums
  *  - geen dubbele titels
- *  - elk artikel heeft een geldige match-herkomst (meta/body/archive)
+ *  - elk artikel heeft een geldige match-herkomst (meta/body/search/archive)
  *  - elk meta-artikel bevat de zoekterm ook echt in titel/beschrijving
  */
 

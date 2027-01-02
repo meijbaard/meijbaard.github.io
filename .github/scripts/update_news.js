@@ -109,6 +109,14 @@ async function main() {
           unique.set(key, article);
           added++;
           console.log(`   + ${article.title} [${article.match}]`);
+        } else if (
+          verdict === "unverifiable" &&
+          (await lib.searchConfirms(article, cfg))
+        ) {
+          article.match = "search";
+          unique.set(key, article);
+          added++;
+          console.log(`   + ${article.title} [search]`);
         } else if (verdict === "unverifiable") {
           review.push(article);
           console.log(`   ? ${article.title} [review]`);

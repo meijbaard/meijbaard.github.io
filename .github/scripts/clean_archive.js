@@ -83,6 +83,9 @@ async function main() {
       } else if (verdict === "nomatch") {
         delete a.match;
         removed.push(a);
+      } else if (await lib.searchConfirms(a, cfg)) {
+        a.match = "search";
+        keep.push(a);
       } else {
         delete a.match;
         review.push(a);
