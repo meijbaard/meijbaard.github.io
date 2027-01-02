@@ -2,6 +2,8 @@
 title: "Projecten"
 pagetitle: "Mijn Projecten"
 permalink: /projecten/
+redirect_from:
+  - /projects/jarvis/
 layout: splash
 description: "Een overzicht van mijn projecten: Begrotingsblik, open-data dashboards en beleidsinitiatieven uit Woudenberg en Baarn."
 header:
