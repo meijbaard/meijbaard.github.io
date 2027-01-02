@@ -21280,5 +21280,33 @@
  "https://www.baarnschecourant.nl/lokaal/politiek/352459/raad-in-de-bres-voor-merhula-": {
   "result": "unverifiable",
   "checkedAt": "2027-01-02T07:43:02.447Z"
+ },
+ "https://xon.nu/nieuws/brand-in-container-bij-bedrijf-in-rhenen/": {
+  "result": "nomatch",
+  "checkedAt": "2027-01-02T10:56:16.546Z"
+ },
+ "https://xon.nu/nieuws/auto-in-brand-aan-het-ronde-erf-in-veenendaal/": {
+  "result": "nomatch",
+  "checkedAt": "2027-01-02T10:56:17.209Z"
+ },
+ "https://www.rtvutrecht.nl/nieuws/4137910/dartscommentator-niels-wilde-een-dartscafe-in-nieuwegein-maar-het-liep-anders": {
+  "result": "nomatch",
+  "checkedAt": "2027-01-02T10:56:18.313Z"
+ },
+ "https://www.rtvutrecht.nl/nieuws/4138543/autos-in-vlammen-op-gegaan-in-amersfoort": {
+  "result": "nomatch",
+  "checkedAt": "2027-01-02T10:56:18.874Z"
+ },
+ "https://www.rtvutrecht.nl/nieuws/4137294/9-jaar-na-moord-anne-faber-is-vertrek-psychiatrische-kliniek-nog-altijd-onzeker": {
+  "result": "nomatch",
+  "checkedAt": "2027-01-02T10:56:19.382Z"
+ },
+ "https://www.rtvutrecht.nl/nieuws/4136823/met-deze-gezonde-high-five-hou-jij-je-goede-voornemens-wel-vol": {
+  "result": "nomatch",
+  "checkedAt": "2027-01-02T10:56:19.962Z"
+ },
+ "https://www.rtvutrecht.nl/nieuws/4138420/rechter-tikt-verhuisbedrijf-op-de-vingers-gezin-geconfronteerd-met-vreemde-extra-kosten": {
+  "result": "nomatch",
+  "checkedAt": "2027-01-02T10:56:20.776Z"
  }
 }
