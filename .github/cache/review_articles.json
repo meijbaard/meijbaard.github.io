@@ -1,5 +1,581 @@
 [
   {
+    "title": "Woudenberg zet drie ondernemers in het zonnetje",
+    "link": "https://www.ad.nl/woudenberg/woudenberg-zet-drie-ondernemers-in-het-zonnetje~ae4f3283/",
+    "pubDate": "2026-11-23T12:53:43.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Raad aan zet bij de Rebelhof: bezwaar in buurt",
+    "link": "https://www.baarnschecourant.nl/lokaal/wonen/1327756/raad-aan-zet-bij-de-rebelhof",
+    "pubDate": "2026-11-14T10:46:24.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "GRIP-wagen komt naar Woudenberg voor klein afval en grondstoffen",
+    "link": "https://www.ad.nl/woudenberg/grip-wagen-komt-naar-woudenberg-voor-klein-afval-en-grondstoffen~afc277af/",
+    "pubDate": "2026-11-10T11:33:26.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn vreest voor busverbinding naar Lage Vuursche",
+    "link": "https://www.baarnschecourant.nl/lokaal/verkeer-en-vervoer/1326493/baarn-vreest-voor-busverbinding-naar-lage-vuursche",
+    "pubDate": "2026-11-09T14:15:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Breemeentje pas in 2027 aangepakt",
+    "link": "https://www.baarnschecourant.nl/nieuws/lokaalnieuws/1325864/breemeentje-pas-in-2027-aangepakt",
+    "pubDate": "2026-11-08T10:45:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Informatieve lezing in De Leuning: ‘Opruimen levert tijdelijke pijn op’",
+    "link": "https://www.baarnschecourant.nl/nieuws/lokaalnieuws/1325866/informatieve-lezing-in-de-leuning-opruimen-levert-tijdelijke-",
+    "pubDate": "2026-11-08T08:30:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Woudenberg start regeling voor senioren die kleiner willen gaan wonen",
+    "link": "https://www.ad.nl/woudenberg/woudenberg-start-regeling-voor-senioren-die-kleiner-willen-gaan-wonen~a1c9a935/",
+    "pubDate": "2026-09-17T11:17:19.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Plan voor herontwikkeling Escherrotonde in Baarn ’in de wachtstand’: provincie heeft geen capaciteit - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/plan-voor-herontwikkeling-escherrotonde-in-baarn-in-de-wachtstand-provincie-heeft-geen-capaciteit/160262366.html",
+    "pubDate": "2026-08-21T20:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Plan voor herontwikkeling Escherrotonde in Baarn ’in de wachtstand’: provincie heeft geen capaciteit De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Erwin redde de hertenkamp in Baarn: ‘Zoiets als dit mag niet verdwijnen’",
+    "link": "https://www.ad.nl/baarn/erwin-redde-de-hertenkamp-in-baarn-zoiets-als-dit-mag-niet-verdwijnen~a45c701d/",
+    "pubDate": "2026-08-14T18:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Ook Baarnse huisartsen verhuizen mee naar nieuwe zorgboulevard op de Drie Eiken",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/ook-baarnse-huisartsen-verhuizen-mee-naar-nieuwe-zorgboulevard-op-de-drie-eiken/159236113.html",
+    "pubDate": "2026-07-27T14:58:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Ook Baarnse huisartsen verhuizen mee naar nieuwe zorgboulevard op de Drie Eiken - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/ook-baarnse-huisartsen-verhuizen-mee-naar-nieuwe-zorgboulevard-op-de-drie-eiken/159236113.html",
+    "pubDate": "2026-07-27T13:03:50.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Ook Baarnse huisartsen verhuizen mee naar nieuwe zorgboulevard op de Drie Eiken De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Nieuw college b&w in Baarn geïnstalleerd; gemeenteraad benoemt drie wethouders",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/1293372/nieuw-college-b-w-in-baarn-geinstalleerd",
+    "pubDate": "2026-07-11T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnaar Rudi van der Wel geïnstalleerd in Provinciale Staten Utrecht, neemt plek in van Baarnaar die wethouder wordt - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnaar-rudi-van-der-wel-genstalleerd-in-provinciale-staten-utrecht-neemt-plek-in-van-baarnaar-die-wethouder-wordt/158537018.html",
+    "pubDate": "2026-07-10T13:07:35.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarnaar Rudi van der Wel geïnstalleerd in Provinciale Staten Utrecht, neemt plek in van Baarnaar die wethouder wordt De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Renovatie statige Wilhelminavijver wordt peperduur, duurste optie kost 3,5 miljoen euro",
+    "link": "https://www.ad.nl/baarn/renovatie-statige-wilhelminavijver-wordt-peperduur-duurste-optie-kost-3-5-miljoen-euro~afb491a0/",
+    "pubDate": "2026-07-08T07:45:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Dreigende sluiting van hertenkampje in Baarn, reddingspoging op komst",
+    "link": "https://www.ad.nl/baarn/dreigende-sluiting-van-hertenkampje-in-baarn-reddingspoging-op-komst~ad53bb6a/",
+    "pubDate": "2026-07-05T18:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarns college presenteert ’menukaart’ met vijf opties voor het herstel van de Wilhelminavijver: tijdlijn blijft onzeker - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarns-college-presenteert-menukaart-met-vijf-opties-voor-het-herstel-van-de-wilhelminavijver-tijdlijn-blijft-onzeker/158208479.html",
+    "pubDate": "2026-07-03T13:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarns college presenteert ’menukaart’ met vijf opties voor het herstel van de Wilhelminavijver: tijdlijn blijft onzeker De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Winkels open op zondag in Woudenberg: dit zijn de plannen van de nieuwe coalitie",
+    "link": "https://www.ad.nl/woudenberg/winkels-open-op-zondag-in-woudenberg-dit-zijn-de-plannen-van-de-nieuwe-coalitie~a3e77a6d/",
+    "pubDate": "2026-07-02T07:03:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Extra raadsvergaderingen voor installatie wethouders",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/1290985/persbericht-bijzondere-extra-raadsvergadering-op-donderdag-9-",
+    "pubDate": "2026-07-01T09:30:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Coalitieakkoord bereikt in Woudenberg, GBW, PRO en VVD dragen wethouders voor",
+    "link": "https://www.ad.nl/woudenberg/coalitieakkoord-bereikt-in-woudenberg-gbw-pro-en-vvd-dragen-wethouders-voor~afc0146d1/275151669/",
+    "pubDate": "2026-06-27T21:46:55.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Vernieuwde Vondellaan in Baarn officieel geopend als doorfietsroute tussen Hilversum en Amersfoort - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/vernieuwde-vondellaan-in-baarn-officieel-geopend-als-doorfietsroute-tussen-hilversum-en-amersfoort/157738580.html",
+    "pubDate": "2026-06-25T10:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Vernieuwde Vondellaan in Baarn officieel geopend als doorfietsroute tussen Hilversum en Amersfoort De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse wethouder wordt wethouder in Woudenberg en dat is best logisch. ’We staan er al jaren op de camping’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-wethouder-wordt-wethouder-in-woudenberg-en-dat-is-best-logisch.-we-staan-er-al-jaren-op-de-camping/157716135.html",
+    "pubDate": "2026-06-25T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarnse wethouder wordt wethouder in Woudenberg en dat is best logisch. ’We staan er al jaren op de camping’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse wethouder wordt wethouder in Woudenberg en dat is best logisch. ’We staan er al jaren op de camping’",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-wethouder-wordt-wethouder-in-woudenberg-en-dat-is-best-logisch.-we-staan-er-al-jaren-op-de-camping/157716135.html",
+    "pubDate": "2026-06-25T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Erehaag voor Anoeska uit Baarn: hardcoremuziek en vrachtwagen als laatste eerbetoon",
+    "link": "https://www.baarnschecourant.nl/nieuws/lokaalnieuws/1287898/erehaag-voor-anoeska-uit-baarn",
+    "pubDate": "2026-06-19T14:30:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnaars krijgen pasje om Eemnessers buiten de deur te houden. ’Na 1 juli niet meer welkom’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnaars-krijgen-pasje-om-eemnessers-buiten-de-deur-te-houden.-na-1-juli-niet-meer-welkom/157238559.html",
+    "pubDate": "2026-06-17T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarnaars krijgen pasje om Eemnessers buiten de deur te houden. ’Na 1 juli niet meer welkom’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Het nieuwe college in Baarn gaat aan de slag",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/1286452/het-nieuwe-college-in-baarn-gaat-aan-de-slag",
+    "pubDate": "2026-06-16T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Binnenspeelplek in Baarn: moeten kinderen ook binnen kunnen spelen? - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-raad-steunt-buitenspeelplan-maar-discussie-over-spelen-bij-slecht-weer-blijft-liggen-waar-kunnen-kinderen-spelen-als-het-regent/155352261.html",
+    "pubDate": "2026-06-07T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Binnenspeelplek in Baarn: moeten kinderen ook binnen kunnen spelen? De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse raad steunt buitenspeelplan, maar discussie over spelen bij slecht weer blijft liggen: ’Waar kunnen kinderen spelen als het regent?’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-raad-steunt-buitenspeelplan-maar-discussie-over-spelen-bij-slecht-weer-blijft-liggen-waar-kunnen-kinderen-spelen-als-het-regent/155352261.html",
+    "pubDate": "2026-06-07T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarnse raad steunt buitenspeelplan, maar discussie over spelen bij slecht weer blijft liggen: ’Waar kunnen kinderen spelen als het regent?’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Vogels uit Baarnse Pekingtuin eindelijk verhuisd: volière bij Hertenkamp in Maarschalksbos nu vol - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/vogels-uit-baarnse-pekingtuin-eindelijk-verhuisd-voliere-bij-hertenkamp-in-maarschalksbos-nu-vol/153517124.html",
+    "pubDate": "2026-05-27T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Vogels uit Baarnse Pekingtuin eindelijk verhuisd: volière bij Hertenkamp in Maarschalksbos nu vol De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Buitendienst van Baarn rijdt elektrisch",
+    "link": "https://www.baarnschecourant.nl/lokaal/duurzaamheid/1276256/buitendienst-van-baarn-rijdt-elektrisch",
+    "pubDate": "2026-05-11T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn rijdt groener met nieuwe elektrische dienstauto’s - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarn-rijdt-groener-met-nieuwe-elektrische-dienstautos/151212735.html",
+    "pubDate": "2026-05-08T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarn rijdt groener met nieuwe elektrische dienstauto’s De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn maakt z’n buitendienst groener: eerste drie elektrische auto’s rijden nu rond",
+    "link": "https://www.ad.nl/baarn/baarn-maakt-zn-buitendienst-groener-eerste-drie-elektrische-autos-rijden-nu-rond~a490c40d/",
+    "pubDate": "2026-05-07T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Nieuwe ondergrondse containers in Baarn",
+    "link": "https://www.baarnschecourant.nl/nieuws/lokaalnieuws/1273044/nieuwe-ondergrondse-containers",
+    "pubDate": "2026-04-28T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Stichting Behoud het Borrebos maakt bezwaar tegen vergunning zakelijke bijeenkomsten op Soestdijk - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/stichting-behoud-het-borrebos-maakt-bezwaar-tegen-vergunning-zakelijke-bijeenkomsten-op-soestdijk/147553188.html",
+    "pubDate": "2026-04-23T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Stichting Behoud het Borrebos maakt bezwaar tegen vergunning zakelijke bijeenkomsten op Soestdijk De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn tegen plan Eemnes: ‘Geen extra verkeer door Eembrugge’",
+    "link": "https://www.baarnschecourant.nl/lokaal/nieuwbouw/1266202/baarn-tegen-plan-eemnes",
+    "pubDate": "2026-04-03T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Fietsbrug over de Eem bij Baarn: nieuw idee op tafel - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/fietsbrug-over-de-eem-bij-baarn-staat-weer-op-de-kaart-drukker-wordt-het-sowieso-in-de-polder-je-kan-er-maar-beter-op-inspelen/144542869.html",
+    "pubDate": "2026-03-27T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Fietsbrug over de Eem bij Baarn: nieuw idee op tafel De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn botst met nieuw plan van projectontwikkelaars Ocriet-wijk: ’Het voelt te vroeg om alles van tafel te vegen’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarn-botst-met-nieuw-plan-van-projectontwikkelaars-ocriet-wijk-het-voelt-te-vroeg-om-alles-van-tafel-te-vegen/144573862.html",
+    "pubDate": "2026-03-27T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarn botst met nieuw plan van projectontwikkelaars Ocriet-wijk: ’Het voelt te vroeg om alles van tafel te vegen’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn botst met nieuw plan van projectontwikkelaars Ocriet-wijk: ’Het voelt te vroeg om alles van tafel te vegen’",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarn-botst-met-nieuw-plan-van-projectontwikkelaars-ocriet-wijk-het-voelt-te-vroeg-om-alles-van-tafel-te-vegen/144573862.html",
+    "pubDate": "2026-03-27T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Fietsbrug over de Eem bij Baarn: nieuw idee op tafel",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/fietsbrug-over-de-eem-bij-baarn-staat-weer-op-de-kaart-drukker-wordt-het-sowieso-in-de-polder-je-kan-er-maar-beter-op-inspelen/144542869.html",
+    "pubDate": "2026-03-27T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "De PvdA rekent op groei: ‘We hebben Baarn echt weer op de rails gezet’",
+    "link": "https://www.baarnschecourant.nl/lokaal/gemeenteraadsverkiezingen/1261461/we-hebben-baarn-echt-weer-op-de-rails-gezet",
+    "pubDate": "2026-03-17T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Paleis Soestdijk gaat eindelijk in de steigers: ‘Heel blij dat het na negen jaar gaat gebeuren’",
+    "link": "https://www.ad.nl/baarn/paleis-soestdijk-gaat-eindelijk-in-de-steigers-heel-blij-dat-het-na-negen-jaar-gaat-gebeuren~aacdba18/",
+    "pubDate": "2026-03-17T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Volière in Pekingtuin gaat weg: vogels naar hertenkamp",
+    "link": "https://www.baarnschecourant.nl/nieuws/lokaalnieuws/1260663/voliere-in-pekingtuin-gaat-weg-vogels-naar-hertenkamp",
+    "pubDate": "2026-03-15T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Hakenkruizen en anti-homoteksten op verkiezingsspandoek bij huizen van lokale politici in Baarn",
+    "link": "https://www.ad.nl/baarn/hakenkruizen-en-anti-homoteksten-op-verkiezingsspandoek-bij-huizen-van-lokale-politici-in-baarn~a504e958/",
+    "pubDate": "2026-03-15T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Hakenkruis en anti-homotekst op spandoeken voor woningen Baarnse politici. ’We hebben aangifte gedaan’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/hakenkruis-en-anti-homotekst-op-spandoeken-voor-woningen-baarnse-politici.-we-hebben-aangifte-gedaan/141950682.html",
+    "pubDate": "2026-03-15T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Hakenkruis en anti-homotekst op spandoeken voor woningen Baarnse politici. ’We hebben aangifte gedaan’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse politieke partijen laten zich horen tegen anti-homo bekladdingen en hakenkruis. ‘Altijd in dialoog blijven bij onvrede’",
+    "link": "https://www.ad.nl/baarn/baarnse-politieke-partijen-laten-zich-horen-tegen-anti-homo-bekladdingen-en-hakenkruis-altijd-in-dialoog-blijven-bij-onvrede~af4e5e6f/",
+    "pubDate": "2026-03-15T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Hakenkruis en anti-homotekst op spandoeken voor woningen Baarnse politici. ’We hebben aangifte gedaan’",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/hakenkruis-en-anti-homotekst-op-spandoeken-voor-woningen-baarnse-politici.-we-hebben-aangifte-gedaan/141950682.html",
+    "pubDate": "2026-03-15T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Gemeente Baarn deelt gratis compost uit",
+    "link": "https://www.ad.nl/baarn/gemeente-baarn-deelt-gratis-compost-uit~ad99e46f/",
+    "pubDate": "2026-03-13T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "‘Nee gezegd, maar ik wil toch door’: deze Baarnse wethouders willen blijven",
+    "link": "https://www.ad.nl/baarn/nee-gezegd-maar-ik-wil-toch-door-deze-baarnse-wethouders-willen-blijven~a1be376f/",
+    "pubDate": "2026-03-13T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Lijsttrekkers reizen af: vragen(v)uurtje over Lage Vuursche",
+    "link": "https://www.baarnschecourant.nl/lokaal/gemeenteraadsverkiezingen/1258576/lijsttrekkers-reizen-af-vragen-v-uurtje-over-lage-vuursche",
+    "pubDate": "2026-03-08T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse raad vindt miljoenen voor herstel Wilhelminavijver te duur: ‘Onverantwoord in bezuinigingsronde’",
+    "link": "https://www.ad.nl/baarn/baarnse-raad-vindt-miljoenen-voor-herstel-wilhelminavijver-te-duur-onverantwoord-in-bezuinigingsronde~a52bb7c1/",
+    "pubDate": "2026-03-02T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Vijver blijft nog droog staan: gemeenteraad vindt eervol herstel te duur",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/1255952/vijver-blijft-nog-droog-staan-gemeenteraad-vindt-eervol-herst",
+    "pubDate": "2026-02-28T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Fietsverbod voor hele Laanstraat in Baarn",
+    "link": "https://www.baarnschecourant.nl/nieuws/lokaalnieuws/1250069/fietsverbod-voor-hele-laanstraat-in-baarn",
+    "pubDate": "2026-02-09T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Verkrotte Baarnse Old Inn eindelijk in de steigers",
+    "link": "https://www.ad.nl/baarn/verkrotte-baarnse-old-inn-eindelijk-in-de-steigers~adbda845/",
+    "pubDate": "2026-02-04T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Rotonde bij BP-station in Baarn is nu officieel ‘gevaarlijk’",
+    "link": "https://www.baarnschecourant.nl/lokaal/verkeer-en-vervoer/1247649/rotonde-bij-bp-station-in-baarn-is-nu-officieel-gevaarlijk",
+    "pubDate": "2026-02-01T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Wilhelminavijver Baarn: herstel kost miljoenen euro's",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/lekke-wilhelminavijver-in-baarn-blijkt-internationale-parel-van-grote-cultuurhistorische-waarde.-restauratie-gaat-miljoenen-kosten/126712502.html",
+    "pubDate": "2026-01-27T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Wilhelminavijver Baarn: herstel kost miljoenen euro's - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/lekke-wilhelminavijver-in-baarn-blijkt-internationale-parel-van-grote-cultuurhistorische-waarde.-restauratie-gaat-miljoenen-kosten/126712502.html",
+    "pubDate": "2026-01-27T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Wilhelminavijver Baarn: herstel kost miljoenen euro's De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Embranchementsweg krijgt een flinke opknapbeurt: meer ruimte en veiligheid voor fietsers - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/embranchementsweg-krijgt-een-flinke-opknapbeurt-meer-ruimte-en-veiligheid-voor-fietsers/125108557.html",
+    "pubDate": "2026-01-23T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Embranchementsweg krijgt een flinke opknapbeurt: meer ruimte en veiligheid voor fietsers De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn presenteert onderzoeksresultaten Wilhelminavijver",
+    "link": "https://www.ad.nl/baarn/baarn-presenteert-onderzoeksresultaten-wilhelminavijver~a9bafd1a/",
+    "pubDate": "2026-01-21T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Werkzaamheden Vondellaan Baarn gestart: straat wordt fietsstraat met ruimte voor bomen",
+    "link": "https://www.ad.nl/baarn/werkzaamheden-vondellaan-baarn-gestart-straat-wordt-fietsstraat-met-ruimte-voor-bomen~a7ba3ef7/",
+    "pubDate": "2026-01-15T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Speciale bomenapp in Baarn: hoe is het met het groen gesteld in de straat",
+    "link": "https://www.baarnschecourant.nl/lokaal/natuur-en-milieu/1238870/speciale-bomenapp-in-baarn-hoe-is-het-met-het-groen-gesteld-i",
+    "pubDate": "2026-01-05T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Meander Medisch Centrum Baarn onderzoekt verhuizing naar bedrijventerrein De Drie Eiken: ’We zijn trots op het ziekenhuis’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/meander-medisch-centrum-baarn-onderzoekt-verhuizing-naar-bedrijventerrein-de-drie-eiken-we-zijn-trots-op-het-ziekenhuis/118350278.html",
+    "pubDate": "2026-01-02T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Meander Medisch Centrum Baarn onderzoekt verhuizing naar bedrijventerrein De Drie Eiken: ’We zijn trots op het ziekenhuis’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Buurt Mesdagplein is afvalcontainer spuugzat: ‘Hij stinkt, hapert en trekt ratten aan’",
+    "link": "https://www.ad.nl/baarn/buurt-mesdagplein-is-afvalcontainer-spuugzat-hij-stinkt-hapert-en-trekt-ratten-aan~ab26de73/",
+    "pubDate": "2025-12-22T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn wil bomen véél meer ruimte gaan geven, en dat is dringend nodig: ‘Anders gaat 30 procent dood’",
+    "link": "https://www.ad.nl/baarn/baarn-wil-bomen-veel-meer-ruimte-gaan-geven-en-dat-is-dringend-nodig-anders-gaat-30-procent-dood~a60ffc9e/",
+    "pubDate": "2025-12-17T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Vragen over nieuwe ontsluitingsweg bij woningbouw Ocrietterrein in Eemnes: ’De gemeente draagt geen cent bij’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/vragen-over-nieuwe-ontsluitingsweg-bij-woningbouw-ocrietterrein-in-eemnes-de-gemeente-draagt-geen-cent-bij/108142000.html",
+    "pubDate": "2025-11-27T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Vragen over nieuwe ontsluitingsweg bij woningbouw Ocrietterrein in Eemnes: ’De gemeente draagt geen cent bij’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Hoognodige vernieuwing Lage Vuursche gaat eindelijk van start: na de rioollucht is het ‘weer prachtig’",
+    "link": "https://www.ad.nl/baarn/hoognodige-vernieuwing-lage-vuursche-gaat-eindelijk-van-start-na-de-rioollucht-is-het-weer-prachtig~a69e855a/",
+    "pubDate": "2025-11-21T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Verder met gescheiden inzamelen afval in Baarn: nieuwe overeenkomst met Verpact",
+    "link": "https://www.baarnschecourant.nl/lokaal/maatschappelijk/1225608/verder-met-gescheiden-inzamelen-afval-in-baarn-nieuwe-overeen",
+    "pubDate": "2025-11-17T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "’Neem aan dat ze zelf ook niet in een sinkhole willen verdwijnen’. Baarn stelt inrijverbod voor vrachtverkeer in op uitvalsweg vanwege risico op instorting - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/neem-aan-dat-ze-zelf-ook-niet-in-een-sinkhole-willen-verdwijnen-.-baarn-stelt-inrijverbod-voor-vrachtverkeer-in-op-uitvalsweg-vanwege-risico-op-instorting/95905192.html",
+    "pubDate": "2025-10-09T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "’Neem aan dat ze zelf ook niet in een sinkhole willen verdwijnen’. Baarn stelt inrijverbod voor vrachtverkeer in op uitvalsweg vanwege risico op instorting De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "’Neem aan dat ze zelf ook niet in een sinkhole willen verdwijnen’. Baarn stelt inrijverbod voor vrachtverkeer in op uitvalsweg vanwege risico op instorting",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/neem-aan-dat-ze-zelf-ook-niet-in-een-sinkhole-willen-verdwijnen-.-baarn-stelt-inrijverbod-voor-vrachtverkeer-in-op-uitvalsweg-vanwege-risico-op-instorting/95905192.html",
+    "pubDate": "2025-10-09T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Meer maatregelen zwerfafval; asociaal gedrag van kleine groep overtreders",
+    "link": "https://www.baarnschecourant.nl/lokaal/maatschappelijk/1206489/meer-maatregelen-zwerfafval",
+    "pubDate": "2025-09-17T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Jarige burgemeester Mark Röell verrast met een vroeg concert in zijn voortuin. ’Niet eerder zo wakker geworden, ben er stil van’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/jarige-burgemeester-mark-roell-verrast-met-een-vroeg-concert-in-zijn-voortuin.-niet-eerder-zo-wakker-geworden-ben-er-stil-van/87106881.html",
+    "pubDate": "2025-08-31T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Jarige burgemeester Mark Röell verrast met een vroeg concert in zijn voortuin. ’Niet eerder zo wakker geworden, ben er stil van’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Jarige burgemeester Mark Röell verrast met een vroeg concert in zijn voortuin. ’Niet eerder zo wakker geworden, ben er stil van’",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/jarige-burgemeester-mark-roell-verrast-met-een-vroeg-concert-in-zijn-voortuin.-niet-eerder-zo-wakker-geworden-ben-er-stil-van/87106881.html",
+    "pubDate": "2025-08-31T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Jarige burgemeester Baarn gewekt door muziekvereniging en mannenkoor op zijn grindpad",
+    "link": "https://www.ad.nl/baarn/jarige-burgemeester-baarn-gewekt-door-muziekvereniging-en-mannenkoor-op-zijn-grindpad~af956a29/",
+    "pubDate": "2025-08-31T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Mooi Baarn vecht kapvergunning bomen Eemstraat aan: ‘Kap in strijd met Bomenbeleidsplan’",
+    "link": "https://www.baarnschecourant.nl/lokaal/natuur-en-milieu/1198220/mooi-baarn-vecht-kapvergunning-bomen-eemstraat-aan-kap-in-str",
+    "pubDate": "2025-08-17T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
     "title": "Plan voor vernieuwd gebouw stopgezet, hoe moet het nu verder met theater De Speeldoos in Baarn?",
     "link": "https://www.ad.nl/baarn/plan-voor-vernieuwd-gebouw-stopgezet-hoe-moet-het-nu-verder-met-theater-de-speeldoos-in-baarn~a8441e28/",
     "pubDate": "2025-08-04T14:32:00.000Z",
@@ -13,13 +589,18 @@
   {
     "title": "Is de Baarnse fietsgedoog-wethouder ’helemaal knettergek’ geworden met zijn zwichten voor fout gedrag? ’Ben je het er niet mee eens? Kom maar met een beter plan’",
     "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/is-de-baarnse-fietsgedoog-wethouder-helemaal-knettergek-geworden-met-zijn-zwichten-voor-fout-gedrag-ben-je-het-er-niet-mee-eens-kom-maar-met-een-beter-plan/78584270.html",
-    "pubDate": "2025-07-20T00:00:00.000Z",
+    "pubDate": "2025-07-20T07:00:00.000Z",
     "source_id": "gooieneemlander.nl",
-    "description": "Een vervroegde 1 april-grap? Nee, de wethouder is bloedserieus. Hij wil fietsen in de winkelstraat - ergernis nummer 1 bij winkelend publiek - gewoon maar gaan toestaan, omdat Baarn geen handhavers heeft om ’stoute fietsers’ aan te pakken en handhaven sowieso ook geen enkele zin heeft. „Als je het er niet mee eens bent: kom met een beter plan.”",
-    "creator": [
-      "Eric Lorier"
-    ],
-    "image_url": "https://prod-img.gooieneemlander.nl/public/incoming/mzksse-4d6a3590.jpg/alternates/SIXTEEN_NINE_1200/4D6A3590.JPG"
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Is de Baarnse fietsgedoog-wethouder ’helemaal knettergek’ geworden met zijn zwichten voor fout gedrag? ’Ben je het er niet mee eens? Kom maar met een beter plan’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/is-de-baarnse-fietsgedoog-wethouder-helemaal-knettergek-geworden-met-zijn-zwichten-voor-fout-gedrag-ben-je-het-er-niet-mee-eens-kom-maar-met-een-beter-plan/78584270.html",
+    "pubDate": "2025-07-20T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Is de Baarnse fietsgedoog-wethouder ’helemaal knettergek’ geworden met zijn zwichten voor fout gedrag? ’Ben je het er niet mee eens? Kom maar met een beter plan’ De Gooi- en Eemlander",
+    "image_url": ""
   },
   {
     "title": "Massale bijensterfte, maar de imkers gaan door: ‘Ik miste mijn volk, bijna zoals je een hond zou missen’",
@@ -44,37 +625,84 @@
     "image_url": "https://images.ad.nl/NWE3MDU5NjVlZTEyZTQ2M2ZlOTAvZGlvLzI1ODIzMzI4Ni9maXQtd2lkdGgvNjk0/mylou-deurloo-noemt-het-plan-voor-het-cultuurhuis-een-blinde-muur"
   },
   {
+    "title": "CDA Baarn wil afgetreden VoorBaarn-wethouder Mark Veldhuizen weer terug. ’Is geprobeerd om de wethouder te overtuigen dat hij moet blijven?’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/cda-baarn-wil-afgetreden-voorbaarn-wethouder-mark-veldhuizen-weer-terug.-is-geprobeerd-om-de-wethouder-te-overtuigen-dat-hij-moet-blijven/69171874.html",
+    "pubDate": "2025-05-28T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "CDA Baarn wil afgetreden VoorBaarn-wethouder Mark Veldhuizen weer terug. ’Is geprobeerd om de wethouder te overtuigen dat hij moet blijven?’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
     "title": "Dit kost renovatie van ‘probleemvijver’ in Baarn: ‘We willen Wilhelminavijver in oude staat herstellen’",
     "link": "https://www.ad.nl/baarn/dit-kost-renovatie-van-probleemvijver-in-baarn-we-willen-wilhelminavijver-in-oude-staat-herstellen~ac75d509/",
-    "pubDate": "2025-05-23T12:00:00.000Z",
+    "pubDate": "2025-05-23T07:00:00.000Z",
     "source_id": "ad.nl",
-    "description": "De gemeente Baarn is van plan de Wilhelminavijver zoveel mogelijk in ere te herstellen. Het slechte nieuws is dat het een dure klus wordt en dat het nog wel even duurt voordat er weer water in de vijver stroomt.",
-    "creator": [
-      "Steven de Groot"
-    ],
-    "image_url": "https://images.ad.nl/N2M1ZWUxMDM4OTk1MjViMTY5ZDIvZGlvLzI1NzkwNzU4OC9maXQtd2lkdGgvNjk0/een-medewerker-verricht-metingen-in-de-bodem-van-de-wilhelminavijver-in-baarn"
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Wilhelminavijver in Baarn wordt in oude glorie hersteld, maar nu nog even niet. Pas eind volgend jaar keert het water terug - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/wilhelminavijver-in-baarn-wordt-in-oude-glorie-hersteld-maar-nu-nog-even-niet.-pas-eind-volgend-jaar-keert-het-water-terug/68271388.html",
+    "pubDate": "2025-05-22T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Wilhelminavijver in Baarn wordt in oude glorie hersteld, maar nu nog even niet. Pas eind volgend jaar keert het water terug De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Lekke vijver in Baarn wordt politieke bom: raad eist snelle reparatie, wethouder zegt ’kan niet’, raad wil het toch - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/lekke-vijver-in-baarn-wordt-politieke-bom-raad-eist-snelle-reparatie-wethouder-zegt-kan-niet-raad-wil-het-toch/58300429.html",
+    "pubDate": "2025-04-17T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Lekke vijver in Baarn wordt politieke bom: raad eist snelle reparatie, wethouder zegt ’kan niet’, raad wil het toch De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Lekke vijver in Baarn wordt politieke bom: raad eist snelle reparatie, wethouder zegt ’kan niet’, raad wil het toch",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/lekke-vijver-in-baarn-wordt-politieke-bom-raad-eist-snelle-reparatie-wethouder-zegt-kan-niet-raad-wil-het-toch/58300429.html",
+    "pubDate": "2025-04-17T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "En weer strandt de vuilniswagen in een smal Baarns straatje: ’Hoe we het oplossen maakt me niet uit, maar dit kan zo niet langer’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/en-weer-strandt-de-vuilniswagen-in-een-smal-baarns-straatje-hoe-we-het-oplossen-maakt-me-niet-uit-maar-dit-kan-zo-niet-langer/52685536.html",
+    "pubDate": "2025-04-02T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "En weer strandt de vuilniswagen in een smal Baarns straatje: ’Hoe we het oplossen maakt me niet uit, maar dit kan zo niet langer’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "En weer strandt de vuilniswagen in een smal Baarns straatje: ’Hoe we het oplossen maakt me niet uit, maar dit kan zo niet langer’",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/en-weer-strandt-de-vuilniswagen-in-een-smal-baarns-straatje-hoe-we-het-oplossen-maakt-me-niet-uit-maar-dit-kan-zo-niet-langer/52685536.html",
+    "pubDate": "2025-04-02T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
   },
   {
     "title": "Wethouder diep door het stof om AZC zonder vergunning: ‘Knullig en onbegrijpelijk’",
     "link": "https://www.ad.nl/baarn/wethouder-diep-door-het-stof-om-azc-zonder-vergunning-knullig-en-onbegrijpelijk~a8a80ca02/",
-    "pubDate": "2025-03-27T07:00:00.000Z",
+    "pubDate": "2025-03-26T07:00:00.000Z",
     "source_id": "ad.nl",
-    "description": "Vlak nadat de Baarnse politiek juist op het hart gedrukt kreeg om verhoudingen te versterken, vlogen de raadsfracties elkaar in de haren tijdens een debat over het ontbreken van de vergunning voor de opvang van asielzoekers: ,,Als deze motie wordt aangenomen, is dat voor het college reden om werkzaamheden te stoppen.”",
-    "creator": [
-      "Steven de Groot"
-    ],
-    "image_url": "https://images.ad.nl/YTBiOGYyNWQ2YWFiMWIwZDM2Y2UvZGlvLzI1NTE0OTk4Ni9maXQtd2lkdGgvNjk0/wethouder-mark-eijbaard-rechts-bood-uitvoerig-zijn-excuses-aan-toch-dienden-twee-raadsleden-een-motie-van-afkeuring-in-die-werd-weggestemd"
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Speciaal debat over illegale opvang vluchtelingen",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/1149735/speciaal-debat-over-illegale-opvang-vluchtelingen",
+    "pubDate": "2025-03-24T08:30:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "Het college van burgemeester en wethouders moet zich woensdag 26 maart verantwoorden over de illegale opvang van vluchtelingen op het Landgoed Paleis Soestdijk. De raadsleden Roy Bruins (ChristenUnie) en Tino Schouten (Lijst Schouten) hebben een interpellatiedebat aangevraagd. Dat is een uitgebreidere vorm van een mondelinge vragen in de raadsvergadering.",
+    "image_url": "https://storage.pubble.nl/96897487/content/2025/3/2fd4f243-5e18-4d8e-b3e2-50fb7a6a7e33_thumb1920.jpg"
   },
   {
     "title": "Nazaat van Anne Franks kastanjeboom geplant bij Joods monument in Baarn",
-    "link": "https://www.ad.nl/baarn/nazaat-van-anne-franks-kastanjeboom-geplant-bij-joods-monument-in-baarn~a7365265/",
-    "pubDate": "2025-03-20T13:48:00.000Z",
+    "link": "https://www.ad.nl/baarn/nazaat-van-anne-franks-kastanjeboom-geplant-bij-joods-monument-in-baarn~a7365265/254920465/",
+    "pubDate": "2025-03-20T13:09:50.000Z",
     "source_id": "ad.nl",
-    "description": "Bij het Joods monument in Baarn is een zeer bijzondere boom geplant. Namelijk een exemplaar die een nazaat is van de boom die vroeger bij Anne Frank in de straat stond.",
-    "creator": [
-      "Maarten Veenendaal"
-    ],
-    "image_url": "https://images.ad.nl/NTIxYjAyZjdkOGMzOWE4YTI0YjIvZGlvLzI1NDkyMDQ2NS9maXQtd2lkdGgvNjk0/cindy-de-vreede-comite-4-en-5-mei-burgemeester-mark-roell-jacqueline-frankenhuis-joods-comite-wethouder-mark-eijbaard-en-chris-roodnat-van-het-joods-comite-planten-de-boom"
+    "description": "",
+    "image_url": ""
   },
   {
     "title": "Baarnse partijen willen debat over ‘illegale’ opvang vluchtelingen bij paleis Soestdijk: ‘Bestuurlijke fouten’",
@@ -101,13 +729,34 @@
   {
     "title": "Soest legt aanleg noodweg voor bouwverkeer naar Griftland stil op verzoek van buurgemeente Baarn",
     "link": "https://www.ad.nl/baarn/soest-legt-aanleg-noodweg-voor-bouwverkeer-naar-griftland-stil-op-verzoek-van-buurgemeente-baarn~ad047f46/",
-    "pubDate": "2025-02-26T16:25:00.000Z",
+    "pubDate": "2025-03-10T07:00:00.000Z",
     "source_id": "ad.nl",
-    "description": "De aanleg van een tijdelijke weg naar de nieuwbouw van het Griftland College in Soest is in overleg met de gemeente Baarn stilgelegd. De aannemer heeft verzuimd een inritvergunning aan te vragen bij de gemeente Baarn.",
-    "creator": [
-      "Piet van Dijk"
-    ],
-    "image_url": "https://images.ad.nl/MjFmMTNmN2E2MWYxZWFiOWQyNzMvZGlvLzI1MzczODY0Mi9maXQtd2lkdGgvNjk0/op-grondgebied-van-baarn-heeft-een-aannemer-een-toegangsweg-vanaf-de-praamgracht-aangelegd-het-is-tijdelijk-nodig-voor-vereer-naar-nieuwbouw-van-het-griftland-college-links-niet-beeld"
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Illegale vluchtelingenopvang bij Soestdijk is veilig bewoonbaar, zegt het COA. Politiek Baarn zit met vragen - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/illegale-vluchtelingenopvang-bij-soestdijk-is-veilig-bewoonbaar-zegt-het-coa.-politiek-baarn-zit-met-vragen/48222100.html",
+    "pubDate": "2025-03-10T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Illegale vluchtelingenopvang bij Soestdijk is veilig bewoonbaar, zegt het COA. Politiek Baarn zit met vragen De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Vluchtelingenopvang zonder vergunning is ’slordig en heel ongelukkig’, maar er gebeurt volgens de wethouder niets stiekems bij paleis Soestdijk - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/vluchtelingenopvang-zonder-vergunning-is-slordig-en-heel-ongelukkig-maar-er-gebeurt-volgens-de-wethouder-niets-stiekems-bij-paleis-soestdijk/47116499.html",
+    "pubDate": "2025-03-06T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Vluchtelingenopvang zonder vergunning is ’slordig en heel ongelukkig’, maar er gebeurt volgens de wethouder niets stiekems bij paleis Soestdijk De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Meander-medewerker viert 50jarig jubileum: ‘Als het hier gaat sluiten, neem ik tevreden afscheid’",
+    "link": "https://www.baarnschecourant.nl/lokaal/achtergrond/1130825/meander-medewerker-viert-50jarig-jubileum-als-het-hier-gaat-s",
+    "pubDate": "2025-01-25T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
   },
   {
     "title": "Nieuwbouwwijk Baarnsche Zoom gaat eindelijk door: 500 huizen op graslanden langs de A1",
@@ -119,6 +768,70 @@
       "Piet van Dijk"
     ],
     "image_url": "https://images.ad.nl/MmQwZDY3MDJhMGMyMzU4MGEwN2UvZGlvLzI1Mjc0ODA0Mi9maXQtd2lkdGgvNjk0/de-baarnsche-zoom-voorheen-de-noordschil-genoemd-gezien-vanaf-de-drakenburgerweg-midden-door-de-foto-loopt-de-a1-die-wordt-afgeschermd"
+  },
+  {
+    "title": "Geen geld, geen mensen: chaotische Aldi-kruising in Baarn blijft zoals hij is. Alleen een slecht riool kan daar nog wat aan doen - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/geen-geld-geen-mensen-chaotische-aldi-kruising-in-baarn-blijft-zoals-hij-is.-alleen-een-slecht-riool-kan-daar-nog-wat-aan-doen/31305559.html",
+    "pubDate": "2025-01-04T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Geen geld, geen mensen: chaotische Aldi-kruising in Baarn blijft zoals hij is. Alleen een slecht riool kan daar nog wat aan doen De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse kerstbomen worden niet meer ingezameld: ‘Als je je boom kan halen, dan kan je hem ook wegbrengen’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-kerstbomen-worden-niet-meer-ingezameld-als-je-je-boom-kan-halen-dan-kan-je-hem-ook-wegbrengen/31380797.html",
+    "pubDate": "2025-01-02T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarnse kerstbomen worden niet meer ingezameld: ‘Als je je boom kan halen, dan kan je hem ook wegbrengen’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Parkeervakken Ericastraat; Baarn erkent dat niet handig is opgetreden",
+    "link": "https://www.baarnschecourant.nl/lokaal/verkeer-en-vervoer/1103870/parkeervakken-ericastraat-baarn-erkent-dat-niet-handig-is-opg",
+    "pubDate": "2024-12-17T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Inwoners uit Baarn kunnen hun stem laten horen tijdens inloopspreekuur met wethouders",
+    "link": "https://www.ad.nl/baarn/inwoners-uit-baarn-kunnen-hun-stem-laten-horen-tijdens-inloopspreekuur-met-wethouders~ae9a9ec5/",
+    "pubDate": "2024-12-11T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Op drukke rotonde vallende boom als geschenk uit de hemel voor de wethouder. ‘Laat zien hoe gevaarlijk het is’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/op-drukke-rotonde-vallende-boom-als-geschenk-uit-de-hemel-voor-de-wethouder.-laat-zien-hoe-gevaarlijk-het-is/29017473.html",
+    "pubDate": "2024-12-09T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Op drukke rotonde vallende boom als geschenk uit de hemel voor de wethouder. ‘Laat zien hoe gevaarlijk het is’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Op drukke rotonde vallende boom als geschenk uit de hemel voor de wethouder. ‘Laat zien hoe gevaarlijk het is’",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/op-drukke-rotonde-vallende-boom-als-geschenk-uit-de-hemel-voor-de-wethouder.-laat-zien-hoe-gevaarlijk-het-is/29017473.html",
+    "pubDate": "2024-12-09T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn spoelt een dikke 100.000 euro door het putje. Voor veel geld gekochte waterattractie wordt niet opgebouwd - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarn-spoelt-een-dikke-100.000-euro-door-het-putje.-voor-veel-geld-gekochte-waterattractie-wordt-niet-opgebouwd/28335746.html",
+    "pubDate": "2024-12-05T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarn spoelt een dikke 100.000 euro door het putje. Voor veel geld gekochte waterattractie wordt niet opgebouwd De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse wethouder treedt tijdelijk terug, collega moet zeer omstreden Cultuurhuis-plan en toekomst van Speeldoos verdedigen - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-wethouder-treedt-tijdelijk-terug-collega-moet-zeer-omstreden-cultuurhuis-plan-en-toekomst-van-speeldoos-verdedigen/28485082.html",
+    "pubDate": "2024-12-04T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarnse wethouder treedt tijdelijk terug, collega moet zeer omstreden Cultuurhuis-plan en toekomst van Speeldoos verdedigen De Gooi- en Eemlander",
+    "image_url": ""
   },
   {
     "title": "Baarnse wethouder treedt tijdelijk terug, collega moet zeer omstreden Cultuurhuis-plan en toekomst van Speeldoos verdedigen",
@@ -143,6 +856,14 @@
     "image_url": "https://images.ad.nl/YzliMDE4NTRkNjRiMzEzYWIyNzkvZGlvLzI1MTIxOTc4Ni9maXQtd2lkdGgvNjk0/wethouder-mark-veldhuizen-legt-zijn-taken-in-ieder-geval-tot-na-het-kerstreces-neer"
   },
   {
+    "title": "Weg met de oranje kliko! Baarn wil nu ineens diftar én nascheiding, maar de vraag is of dat wel kan - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/weg-met-de-oranje-kliko-baarn-wil-nu-ineens-diftar-en-nascheiding-maar-de-vraag-is-of-dat-wel-kan/24082039.html",
+    "pubDate": "2024-10-29T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Weg met de oranje kliko! Baarn wil nu ineens diftar én nascheiding, maar de vraag is of dat wel kan De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
     "title": "Wethouders Baarn willen op laagdrempelige manier contact leggen met inwoners",
     "link": "https://www.ad.nl/baarn/wethouders-baarn-willen-op-laagdrempelige-manier-contact-leggen-met-inwoners~a854cb96/",
     "pubDate": "2024-09-25T16:06:00.000Z",
@@ -154,15 +875,164 @@
     "image_url": "https://images.ad.nl/OGZjYTNiYmY2YWY3M2Q2OTk4MWUvZGlvLzI0NDUyMjQxMy9maXQtd2lkdGgvNjk0/wethouder-mark-eijbaard-is-een-van-de-wethouders-die-de-komende-maanden-de-wijken-van-baarn-in-gaat-om-met-inwoners-te-spreken"
   },
   {
+    "title": "Lage Vuursche krijgt geen glasvezel, maar koninklijk dorpje geeft niet op. ‘Als zelfs kleine plaatsen in Drenthe het krijgen...’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/lage-vuursche-krijgt-geen-glasvezel-maar-koninklijk-dorpje-geeft-niet-op.-als-zelfs-kleine-plaatsen-in-drenthe-het-krijgen.../15986964.html",
+    "pubDate": "2024-07-17T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Lage Vuursche krijgt geen glasvezel, maar koninklijk dorpje geeft niet op. ‘Als zelfs kleine plaatsen in Drenthe het krijgen...’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Lage Vuursche krijgt geen glasvezel, maar koninklijk dorpje geeft niet op. ‘Als zelfs kleine plaatsen in Drenthe het krijgen...’",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/lage-vuursche-krijgt-geen-glasvezel-maar-koninklijk-dorpje-geeft-niet-op.-als-zelfs-kleine-plaatsen-in-drenthe-het-krijgen.../15986964.html",
+    "pubDate": "2024-07-17T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Medewerker recyclingstation mishandeld door bezoeker die te veel afval wilde wegbrengen: ‘Diep triest’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/medewerker-recyclingstation-mishandeld-door-bezoeker-die-te-veel-afval-wilde-wegbrengen-diep-triest/15821187.html",
+    "pubDate": "2024-07-12T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Medewerker recyclingstation mishandeld door bezoeker die te veel afval wilde wegbrengen: ‘Diep triest’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Medewerker recyclingstation mishandeld door bezoeker die te veel afval wilde wegbrengen: ‘Diep triest’",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/medewerker-recyclingstation-mishandeld-door-bezoeker-die-te-veel-afval-wilde-wegbrengen-diep-triest/15821187.html",
+    "pubDate": "2024-07-12T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
     "title": "Medewerker recyclingstation Baarn mishandeld na discussie: ‘Raakt ons diep’",
     "link": "https://www.ad.nl/amersfoort/medewerker-recyclingstation-baarn-mishandeld-na-discussie-raakt-ons-diep~a3e43581/",
-    "pubDate": "2024-07-10T19:11:00.000Z",
+    "pubDate": "2024-07-11T07:00:00.000Z",
     "source_id": "ad.nl",
-    "description": "Een medewerker van het recyclingstation in Baarn is afgelopen zaterdag mishandeld na een discussie over de maximaal aan te bieden hoeveelheid bouw- en sloopafval. De medewerker is gewond geraakt. Er is aangifte gedaan.",
-    "creator": [
-      "Emma Thies"
-    ],
-    "image_url": "https://images.ad.nl/ODEyNTEyNzcyZWE1OWQ5YjQxYmMvZGlvLzI0NTg2MDEzMy9maXQtd2lkdGgvNjk0/het-recyclingstation-in-baarn"
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Feestelijke opening voetbaltrapveldje en skatepark; vooral jeugd ook van harte welkom",
+    "link": "https://www.baarnschecourant.nl/lokaal/activiteiten/1046511/feestelijke-opening-voetbaltrapveldje-en-skatepark-vooral-jeu",
+    "pubDate": "2024-07-03T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Vier bomen gekapt aan Torenlaan: ‘We doen ons best gevaar te voorkomen’",
+    "link": "https://www.baarnschecourant.nl/lokaal/natuur-en-milieu/1043421/vier-bomen-gekapt-aan-torenlaan-we-doen-ons-best-gevaar-te-vo",
+    "pubDate": "2024-06-21T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Koninklijke wachtkamer als radiostudio voor podcast over station",
+    "link": "https://www.baarnschecourant.nl/lokaal/achtergrond/1039673/koninklijke-wachtkamer-als-radiostudio-voor-podcast-over-station",
+    "pubDate": "2024-06-08T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "De Wilhelminavijver, gemeentelijk monument in Baarn, loopt leeg",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/1036435/de-wilhelminavijver-gemeentelijk-monument-in-baarn-loopt-leeg",
+    "pubDate": "2024-05-30T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Wilhelminavijver is zo lek als een mandje, en dat is niet het enige monument dat Baarn laat verslonzen - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/wilhelminavijver-is-zo-lek-als-een-mandje-en-dat-is-niet-het-enige-monument-dat-baarn-laat-verslonzen/13427802.html",
+    "pubDate": "2024-05-30T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Wilhelminavijver is zo lek als een mandje, en dat is niet het enige monument dat Baarn laat verslonzen De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Wilhelminavijver is zo lek als een mandje, en dat is niet het enige monument dat Baarn laat verslonzen",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/wilhelminavijver-is-zo-lek-als-een-mandje-en-dat-is-niet-het-enige-monument-dat-baarn-laat-verslonzen/13427802.html",
+    "pubDate": "2024-05-30T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse afvalinzameling werd betaald door andere gemeenten, door fout bij inzamelaar RMN. Twee inzamelroutes nooit aan Baarn doorberekend - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-afvalinzameling-werd-betaald-door-andere-gemeenten-door-fout-bij-inzamelaar-rmn.-twee-inzamelroutes-nooit-aan-baarn-doorberekend/13295512.html",
+    "pubDate": "2024-05-27T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarnse afvalinzameling werd betaald door andere gemeenten, door fout bij inzamelaar RMN. Twee inzamelroutes nooit aan Baarn doorberekend De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse afvalinzameling werd betaald door andere gemeenten, door fout bij inzamelaar RMN. Twee inzamelroutes nooit aan Baarn doorberekend",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-afvalinzameling-werd-betaald-door-andere-gemeenten-door-fout-bij-inzamelaar-rmn.-twee-inzamelroutes-nooit-aan-baarn-doorberekend/13295512.html",
+    "pubDate": "2024-05-27T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Spoorovergang Luitenant Generaal van Heutszlaan moet veiliger; flitscamera een van de mogelijke maatregelen",
+    "link": "https://www.baarnschecourant.nl/lokaal/achtergrond/1024980/spoorovergang-luitenant-generaal-van-heutszlaan-moet-veiliger",
+    "pubDate": "2024-04-21T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Cartoon: Stereotype Zwarte Piet heeft wat de politiek betreft zijn langste tijd gehad in Baarn - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/cartoon-stereotype-zwarte-piet-heeft-wat-de-politiek-betreft-zijn-langste-tijd-gehad-in-baarn/6101300.html",
+    "pubDate": "2024-04-13T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Cartoon: Stereotype Zwarte Piet heeft wat de politiek betreft zijn langste tijd gehad in Baarn De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Cartoon: Stereotype Zwarte Piet heeft wat de politiek betreft zijn langste tijd gehad in Baarn",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/cartoon-stereotype-zwarte-piet-heeft-wat-de-politiek-betreft-zijn-langste-tijd-gehad-in-baarn/6101300.html",
+    "pubDate": "2024-04-13T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Bijzonder moment in paleistuin waar prinses Beatrix groepsportret onthult: ‘Het voelt een beetje als thuiskomen’",
+    "link": "https://www.baarnschecourant.nl/lokaal/overig/1020658/bijzonder-moment-in-paleistuin-waar-prinses-beatrix-groepspor",
+    "pubDate": "2024-04-05T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Gemeente onderneemt actie op De Geerenweg: spijt van supersmalle zebra’s",
+    "link": "https://www.baarnschecourant.nl/lokaal/overig/1017103/spijt-van-supersmalle-zebras",
+    "pubDate": "2024-03-23T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Bouw van nieuwe woonwijk Baarn op losse schroeven door elektriciteitstekort: extra hoogspanningsstation nodig - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/bouw-van-nieuwe-woonwijk-baarn-op-losse-schroeven-door-elektriciteitstekort-extra-hoogspanningsstation-nodig/11831577.html",
+    "pubDate": "2024-03-23T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Bouw van nieuwe woonwijk Baarn op losse schroeven door elektriciteitstekort: extra hoogspanningsstation nodig De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn wacht ongelukken en claims niet af en past bizar smalle zebra’s snel aan - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarn-wacht-ongelukken-en-claims-niet-af-en-past-bizar-smalle-zebra-s-snel-aan/11831296.html",
+    "pubDate": "2024-03-20T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarn wacht ongelukken en claims niet af en past bizar smalle zebra’s snel aan De Gooi- en Eemlander",
+    "image_url": ""
   },
   {
     "title": "Baarn start campagne voor betere afvalscheiding: ‘Als we niet uitkijken dan rijzen de afvalkosten de pan uit’",
@@ -176,6 +1046,30 @@
     "image_url": "https://images.ad.nl/NTExMTdlMzdlZmI2ZjllYTQxNDUvZGlvLzIzNDI1MjA5MC9maXQtd2lkdGgvNjk0/de-gemeente-baarn-had-al-eerder-campagnes-om-pmd-goed-te-scheiden"
   },
   {
+    "title": "Snel een plan voor veiliger Embranchementsweg",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/1011267/snel-een-plan-voor-veiliger-embranchementsweg",
+    "pubDate": "2024-03-03T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarns raadslid Tino Schouten start petitie voor doorgaan Royal Park-concerten - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarns-raadslid-tino-schouten-start-petitie-voor-doorgaan-royal-park-concerten/11793784.html",
+    "pubDate": "2024-02-22T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarns raadslid Tino Schouten start petitie voor doorgaan Royal Park-concerten De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarns raadslid Tino Schouten start petitie voor doorgaan Royal Park-concerten",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarns-raadslid-tino-schouten-start-petitie-voor-doorgaan-royal-park-concerten/11793784.html",
+    "pubDate": "2024-02-22T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
     "title": "Petitie om schrappen Royal Park-concerten bij Paleis Soestdijk te voorkomen",
     "link": "https://www.ad.nl/baarn/petitie-om-schrappen-royal-park-concerten-bij-paleis-soestdijk-te-voorkomen~aa559c5a/",
     "pubDate": "2024-02-21T17:25:00.000Z",
@@ -185,6 +1079,438 @@
       "Piet van Dijk"
     ],
     "image_url": "https://images.ad.nl/MjdjZTk2ZTRhNTcwYTJkZjY1MWYvZGlvLzIzMzQ0ODI4MC9maXQtd2lkdGgvNjk0/een-royal-park-concert-in-juli-vorig-jaar"
+  },
+  {
+    "title": "Lezersvraag beantwoord: Wat is nu de toekomst van Paleis Soestdijk?",
+    "link": "https://www.baarnschecourant.nl/lokaal/achtergrond/1007803/lezersvraag-beantwoord-wat-is-nu-de-toekomst-van-paleis-soest",
+    "pubDate": "2024-02-20T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Gaan de Royal Park-concerten deze zomer door bij paleis Soestdijk? De gemeente Baarn kan nog niets beloven",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/gaan-de-royal-park-concerten-deze-zomer-door-bij-paleis-soestdijk-de-gemeente-baarn-kan-nog-niets-beloven/11778082.html",
+    "pubDate": "2024-02-18T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Gaan de Royal Park-concerten deze zomer door bij paleis Soestdijk? De gemeente Baarn kan nog niets beloven - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/gaan-de-royal-park-concerten-deze-zomer-door-bij-paleis-soestdijk-de-gemeente-baarn-kan-nog-niets-beloven/11778082.html",
+    "pubDate": "2024-02-18T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Gaan de Royal Park-concerten deze zomer door bij paleis Soestdijk? De gemeente Baarn kan nog niets beloven De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Eigenaar Paleis Soestdijk nu aan zet voor nieuw overleg over de toekomst, zegt Baarn",
+    "link": "https://www.ad.nl/baarn/eigenaar-paleis-soestdijk-nu-aan-zet-voor-nieuw-overleg-over-de-toekomst-zegt-baarn~abdacd1e/",
+    "pubDate": "2024-02-16T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Saillant: paleis Soestdijk valt voortaan onder wethouder die altijd tegen de plannen stemde - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/saillant-paleis-soestdijk-valt-voortaan-onder-wethouder-die-altijd-tegen-de-plannen-stemde/11753251.html",
+    "pubDate": "2024-02-15T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Saillant: paleis Soestdijk valt voortaan onder wethouder die altijd tegen de plannen stemde De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Saillant: paleis Soestdijk valt voortaan onder wethouder die altijd tegen de plannen stemde",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/saillant-paleis-soestdijk-valt-voortaan-onder-wethouder-die-altijd-tegen-de-plannen-stemde/11753251.html",
+    "pubDate": "2024-02-15T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Akkoord over Maarschalksbos",
+    "link": "https://www.baarnschecourant.nl/lokaal/natuur-en-milieu/1001619/akkoord-over-maarschalksbos",
+    "pubDate": "2024-01-28T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn sluit voor 350.000 euro deal met alle erfgenamen van Bosje van IJsendijk - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarn-sluit-voor-350.000-euro-deal-met-alle-erfgenamen-van-bosje-van-ijsendijk/11754020.html",
+    "pubDate": "2024-01-28T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarn sluit voor 350.000 euro deal met alle erfgenamen van Bosje van IJsendijk De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Escherrotonde in Baarn is straks de Escherrotonde niet meer, want voor het monument is geen plek - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/escherrotonde-in-baarn-is-straks-de-escherrotonde-niet-meer-want-voor-het-monument-is-geen-plek/11691035.html",
+    "pubDate": "2023-12-22T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Escherrotonde in Baarn is straks de Escherrotonde niet meer, want voor het monument is geen plek De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Een vlaggenmast met wat lampies? Dat kan niet, dus regelde Edwin binnen 69 telefoontjes een échte kerstboom",
+    "link": "https://www.ad.nl/baarn/een-vlaggenmast-met-wat-lampies-dat-kan-niet-dus-regelde-edwin-binnen-69-telefoontjes-een-echte-kerstboom~a0722d2a/",
+    "pubDate": "2023-12-15T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse college bemant uit nood voor één middag zelf de balie - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-college-bemant-uit-nood-voor-een-middag-zelf-de-balie/11678398.html",
+    "pubDate": "2023-12-06T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarnse college bemant uit nood voor één middag zelf de balie De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse college bemant uit nood voor één middag zelf de balie",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarnse-college-bemant-uit-nood-voor-een-middag-zelf-de-balie/11678398.html",
+    "pubDate": "2023-12-06T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Wie gemeente belt, moet niet gek opkijken als de burgemeester opneemt: ‘Hallo, met Mark Roëll’",
+    "link": "https://www.ad.nl/baarn/wie-gemeente-belt-moet-niet-gek-opkijken-als-de-burgemeester-opneemt-hallo-met-mark-roell~a1c5b2d3/",
+    "pubDate": "2023-12-05T08:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Kap dreigt voor bomen langs groene entree Baarn, tientallen bomen zijn er slecht aan toe - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/kap-dreigt-voor-bomen-langs-groene-entree-baarn-tientallen-bomen-zijn-er-slecht-aan-toe/11675828.html",
+    "pubDate": "2023-11-30T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Kap dreigt voor bomen langs groene entree Baarn, tientallen bomen zijn er slecht aan toe De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Kap dreigt voor bomen langs groene entree Baarn, tientallen bomen zijn er slecht aan toe",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/kap-dreigt-voor-bomen-langs-groene-entree-baarn-tientallen-bomen-zijn-er-slecht-aan-toe/11675828.html",
+    "pubDate": "2023-11-30T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn wil dagelijks twee boa's in de Laanstraat. ’Mensen zijn een stuk zinniger dan paaltjes’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarn-wil-dagelijks-twee-boas-in-de-laanstraat.-mensen-zijn-een-stuk-zinniger-dan-paaltjes/11662021.html",
+    "pubDate": "2023-11-17T08:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarn wil dagelijks twee boa's in de Laanstraat. ’Mensen zijn een stuk zinniger dan paaltjes’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Elektronisch hek bij begraafplaats",
+    "link": "https://www.baarnschecourant.nl/lokaal/achtergrond/976260/elektronisch-hek-bij-begraafplaats",
+    "pubDate": "2023-11-03T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Directie Meander verandert van toon; Tijd gaat dringen in dossier Maarschalksbos",
+    "link": "https://www.baarnschecourant.nl/lokaal/achtergrond/958937/directie-meander-verandert-van-toon-tijd-gaat-dringen-in-doss",
+    "pubDate": "2023-09-10T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Erfgenamen willen wandelbos terug",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/957888/erfgenamen-willen-wandelbos-terug",
+    "pubDate": "2023-09-06T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Petitie voor bruggetje aan de Koekoeksbloemlaan; Advies om Baarn Buurt Mee te gebruiken",
+    "link": "https://www.baarnschecourant.nl/lokaal/mensen/954695/petitie-voor-bruggetje-aan-de-koekoeksbloemlaan-advies-om-baa",
+    "pubDate": "2023-08-26T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Laadpaal Nachtegaalllaan in Baarn onbruikbaar gemaakt",
+    "link": "https://www.baarnschecourant.nl/112/overig/947737/laadpaal-nachtegaalllaan-in-baarn-onbruikbaar-gemaakt",
+    "pubDate": "2023-07-22T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Erfgenamen van grond ziekenhuis Meander in Baarn zien liever sloop dan verbouwing",
+    "link": "https://www.ad.nl/amersfoort/erfgenamen-van-grond-ziekenhuis-meander-in-baarn-zien-liever-sloop-dan-verbouwing~ad4bf641/",
+    "pubDate": "2023-07-14T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Erven handhaven bezwaren; gang naar de rechter om Maarschalksbos lijkt onvermijdelijk",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/944751/erven-handhaven-bezwaren-gang-naar-de-rechter-om-maarschalksb",
+    "pubDate": "2023-07-09T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Terugblik: Druilerig weer op Dag van de Piano",
+    "link": "https://www.baarnschecourant.nl/lokaal/muziek/943831/terugblik-druilerig-weer-op-dag-van-de-piano",
+    "pubDate": "2023-07-05T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Fors personeelstekort op gemeentehuis in Baarn in een jaar tijd volledig weggewerkt. ’We zijn het Telstar van gemeenteland. We leiden jong talent op’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/fors-personeelstekort-op-gemeentehuis-in-baarn-in-een-jaar-tijd-volledig-weggewerkt.-we-zijn-het-telstar-van-gemeenteland.-we-leiden-jong-talent-op/11579463.html",
+    "pubDate": "2023-06-30T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Fors personeelstekort op gemeentehuis in Baarn in een jaar tijd volledig weggewerkt. ’We zijn het Telstar van gemeenteland. We leiden jong talent op’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Fors personeelstekort op gemeentehuis in Baarn in een jaar tijd volledig weggewerkt. ’We zijn het Telstar van gemeenteland. We leiden jong talent op’",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/fors-personeelstekort-op-gemeentehuis-in-baarn-in-een-jaar-tijd-volledig-weggewerkt.-we-zijn-het-telstar-van-gemeenteland.-we-leiden-jong-talent-op/11579463.html",
+    "pubDate": "2023-06-30T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Mogelijk beter internet voor Zuidereind: ‘We zijn in gesprek over glasvezel’",
+    "link": "https://www.baarnschecourant.nl/lokaal/economie/938984/we-zijn-in-gesprek-over-glasvezel",
+    "pubDate": "2023-06-18T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Op de fiets van Amersfoort naar Hilversum? Straks ligt er een snelle route klaar",
+    "link": "https://www.ad.nl/amersfoort/op-de-fiets-van-amersfoort-naar-hilversum-straks-ligt-er-een-snelle-route-klaar~a2996fb3/",
+    "pubDate": "2023-05-25T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "E-Waste Race weer van start: Gastles met wethouder Mark op Guido de Brès",
+    "link": "https://www.baarnschecourant.nl/lokaal/maatschappelijk/928496/e-waste-race-weer-van-start",
+    "pubDate": "2023-05-11T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Ziekenhuis stopt dagbehandeling voor pijn en ogen",
+    "link": "https://www.baarnschecourant.nl/lokaal/achtergrond/905250/ziekenhuis-stopt-dagbehandeling-voor-pijn-en-ogen",
+    "pubDate": "2023-02-27T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Hoop op Koningsdag nog niet vervlogen",
+    "link": "https://www.baarnschecourant.nl/lokaal/evenementen/904806/hoop-op-koningsdag-nog-niet-vervlogen",
+    "pubDate": "2023-02-26T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Meander trekt zich grotendeels terug uit Baarn: ruimte om déze wens van de gemeente te realiseren ontstaat",
+    "link": "https://www.ad.nl/amersfoort/meander-trekt-zich-grotendeels-terug-uit-baarn-ruimte-om-deze-wens-van-de-gemeente-te-realiseren-ontstaat~aa004a10/227860268/",
+    "pubDate": "2023-02-23T20:52:42.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Is de kok van Tutto Pepe er vandoor?",
+    "link": "https://www.baarnschecourant.nl/lokaal/zakelijk/899390/is-de-kok-van-tutto-pepe-er-vandoor-",
+    "pubDate": "2023-02-07T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Op weg naar een slagvaardige, efficiënte gemeentelijke organisatie",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/887142/op-weg-naar-een-slagvaardige-efficiente-organisatie",
+    "pubDate": "2022-12-22T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarnse klachten over vliegverkeer op website gemeente, 9.350 meldingen vlieghinder",
+    "link": "https://www.baarnschecourant.nl/lokaal/achtergrond/872858/baarnse-klachten-over-vliegverkeer-op-website-gemeente-9-350-me",
+    "pubDate": "2022-11-07T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Raad op pad bij de boeren; frustratie over traag internet",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/871480/raad-op-pad-bij-de-boeren-frustratie-over-traag-internet",
+    "pubDate": "2022-11-02T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Wat moet er gebeuren met het ziekenhuis van Baarn? ‘Woningen liggen voor de hand’",
+    "link": "https://www.ad.nl/amersfoort/wat-moet-er-gebeuren-met-het-ziekenhuis-van-baarn-woningen-liggen-voor-de-hand~a94da900/",
+    "pubDate": "2022-10-28T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Mark Veldhuizen wordt de eerste locoburgemeester",
+    "link": "https://www.baarnschecourant.nl/lokaal/achtergrond/836204/mark-veldhuizen-wordt-de-eerste-locoburgemeester",
+    "pubDate": "2022-06-28T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Kritiek op keuze voor alleen maar witte mannen in gemeentebestuur Baarn. Heidi van Otten: 'Ik wilde ook wethouder worden, maar partij besloot anders - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/kritiek-op-keuze-voor-alleen-maar-witte-mannen-in-gemeentebestuur-baarn.-heidi-van-otten-ik-wilde-ook-wethouder-worden-maar-partij-besloot-anders/11389356.html",
+    "pubDate": "2022-06-22T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Kritiek op keuze voor alleen maar witte mannen in gemeentebestuur Baarn. Heidi van Otten: 'Ik wilde ook wethouder worden, maar partij besloot anders De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Kritiek op keuze voor alleen maar witte mannen in gemeentebestuur Baarn. Heidi van Otten: 'Ik wilde ook wethouder worden, maar partij besloot anders",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/kritiek-op-keuze-voor-alleen-maar-witte-mannen-in-gemeentebestuur-baarn.-heidi-van-otten-ik-wilde-ook-wethouder-worden-maar-partij-besloot-anders/11389356.html",
+    "pubDate": "2022-06-22T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn heeft nieuw college rond: een Utrechter, een Leersummer en twee Baarnaars komen aan het roer - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarn-heeft-nieuw-college-rond-een-utrechter-een-leersummer-en-twee-baarnaars-komen-aan-het-roer/11377762.html",
+    "pubDate": "2022-06-02T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarn heeft nieuw college rond: een Utrechter, een Leersummer en twee Baarnaars komen aan het roer De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Drie nieuwe wethouders en één ‘oude’ in gemeentebestuur Baarn",
+    "link": "https://www.ad.nl/amersfoort/drie-nieuwe-wethouders-en-een-oude-in-gemeentebestuur-baarn~a474849a/",
+    "pubDate": "2022-06-02T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarn heeft nieuw college rond: een Utrechter, een Leersummer en twee Baarnaars komen aan het roer",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarn-heeft-nieuw-college-rond-een-utrechter-een-leersummer-en-twee-baarnaars-komen-aan-het-roer/11377762.html",
+    "pubDate": "2022-06-02T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Omstreden fietspad achter paleis Soestdijk geschrapt na Baarnse blunderparade; Politiek legt project tot nader order stil: ’Eerst kijken of het wel nodig is en of er geen beter alternatief is’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/omstreden-fietspad-achter-paleis-soestdijk-geschrapt-na-baarnse-blunderparade-politiek-legt-project-tot-nader-order-stil-eerst-kijken-of-het-wel-nodig-is-en-of-er-geen-beter-alternatief-is/11363272.html",
+    "pubDate": "2022-05-11T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Omstreden fietspad achter paleis Soestdijk geschrapt na Baarnse blunderparade; Politiek legt project tot nader order stil: ’Eerst kijken of het wel nodig is en of er geen beter alternatief is’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Schuurtje in je voortuin? 1500 euro boete! Maar niet voor Ruud, want hij heeft een (slimme) oplossing",
+    "link": "https://www.ad.nl/amersfoort/schuurtje-in-je-voortuin-1500-euro-boete-maar-niet-voor-ruud-want-hij-heeft-een-slimme-oplossing~a49a2941/",
+    "pubDate": "2022-04-12T07:00:00.000Z",
+    "source_id": "ad.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Lintje voor Peter Blokker bij afscheid van raadsleden",
+    "link": "https://www.baarnschecourant.nl/lokaal/overig/806057/lintje-voor-peter-blokker-bij-afscheid-van-raadsleden",
+    "pubDate": "2022-03-30T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Teleurstelling over de Tolweg: ‘Er is iets aan de hand wat ik niet snap’",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/786037/teleurstelling-over-de-tolweg-er-is-iets-aan-de-hand-wat-ik-nie",
+    "pubDate": "2022-01-26T08:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "VVD-leden stemmen voor lijsttrekker",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/761328/vvd-leden-stemmen-voor-lijsttrekker",
+    "pubDate": "2021-10-16T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Drie lijsttrekkers, nog vijf te gaan",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/693864/drie-lijsttrekkers-nog-vijf-te-gaan",
+    "pubDate": "2021-07-06T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Raad in de bres voor Merhula",
+    "link": "https://www.baarnschecourant.nl/lokaal/politiek/352459/raad-in-de-bres-voor-merhula-",
+    "pubDate": "2020-07-13T07:00:00.000Z",
+    "source_id": "baarnschecourant.nl",
+    "description": "",
+    "image_url": ""
+  },
+  {
+    "title": "Baarns Sinterklaascomité overvallen door anti-Zwarte-Piet-besluit van gemeenteraad; ’Niemand heeft van tevoren contact met ons opgenomen’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/baarns-sinterklaascomite-overvallen-door-anti-zwarte-piet-besluit-van-gemeenteraad-niemand-heeft-van-tevoren-contact-met-ons-opgenomen/6095439.html",
+    "pubDate": "2020-06-25T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Baarns Sinterklaascomité overvallen door anti-Zwarte-Piet-besluit van gemeenteraad; ’Niemand heeft van tevoren contact met ons opgenomen’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "Integraal kindcentrum Villa Vrolik opent deuren - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/regio/gooi-en-eemland/integraal-kindcentrum-villa-vrolik-opent-deuren/9814201.html",
+    "pubDate": "2017-09-22T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "Integraal kindcentrum Villa Vrolik opent deuren De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "’Verplaats het gasontvangstation in Baarn’ - De Gooi- en Eemlander",
+    "link": "https://www.gooieneemlander.nl/incoming/verplaats-het-gasontvangstation-in-baarn/9758881.html",
+    "pubDate": "2016-10-13T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "’Verplaats het gasontvangstation in Baarn’ De Gooi- en Eemlander",
+    "image_url": ""
+  },
+  {
+    "title": "’Verplaats het gasontvangstation in Baarn’",
+    "link": "https://www.gooieneemlander.nl/incoming/verplaats-het-gasontvangstation-in-baarn/9758881.html",
+    "pubDate": "2016-10-13T07:00:00.000Z",
+    "source_id": "gooieneemlander.nl",
+    "description": "",
+    "image_url": ""
   },
   {
     "title": "Baarnse en Soester politici in verkiezingstijd druk op Twitter",
