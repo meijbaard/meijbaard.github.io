@@ -1,0 +1,11 @@
+<div class="voet">
+  <span>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</span>
+  <nav aria-label="Elders">
+    <ul>
+      {%- for link in site.footer.links %}
+      <li><a href="{{ link.url }}"{% if link.url contains "://" %} rel="nofollow noopener noreferrer"{% endif %}>{{ link.label }}</a></li>
+      {%- endfor %}
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+    </ul>
+  </nav>
+</div>

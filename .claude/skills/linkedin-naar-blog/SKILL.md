@@ -61,6 +61,7 @@ Front matter exact volgens de conventie in deze repo:
 ```yaml
 ---
 title: "De titel zoals op LinkedIn"
+description: "Eén zin die zegt waar het bericht over gaat; staat in de overzichten en op de startpagina."
 date: 2026-07-27 10:00:00 +0200
 categories:
   - blog

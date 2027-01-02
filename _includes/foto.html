@@ -1,0 +1,10 @@
+{%- comment -%}
+  De foto boven een pagina. Het leesvlak (.blad) schuift eroverheen; er staat
+  dus nooit tekst op deze foto.
+{%- endcomment -%}
+{%- assign foto = page.header.overlay_image | default: page.header.image -%}
+{%- if foto -%}
+<div class="foto">
+  <img src="{{ foto | relative_url }}" alt="{{ page.header.image_description | default: page.header.caption | default: '' | escape }}" fetchpriority="high">
+</div>
+{%- endif -%}

@@ -1,0 +1,18 @@
+{%- comment -%}
+  "In dit bericht": een lijst met de tussenkoppen, vanaf drie stuks. Van een kop
+  als "Het Cultuurhuis: Muren bouwen" staat alleen het deel voor de dubbele punt er.
+{%- endcomment -%}
+{%- assign delen = include.html | split: '<h2 id="' -%}
+{%- if delen.size > 3 -%}
+<nav class="inhoud" aria-label="Op deze pagina">
+  <p class="inhoud__titel">{% if page.collection == "posts" %}In dit bericht{% else %}Op deze pagina{% endif %}</p>
+  <ul>
+    {%- for deel in delen offset: 1 %}
+    {%- assign anker = deel | split: '"' | first %}
+    {%- assign begin = anker | append: '">' %}
+    {%- assign tekst = deel | split: "</h2>" | first | remove_first: begin | strip_html | split: ": " | first %}
+    <li><a href="#{{ anker }}">{{ tekst }}</a></li>
+    {%- endfor %}
+  </ul>
+</nav>
+{%- endif -%}

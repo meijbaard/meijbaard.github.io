@@ -1,0 +1,25 @@
+{%- comment -%}
+  Overschrijft masthead.html van het thema. De klassen greedy-nav, visible-links,
+  hidden-links en search__toggle horen bij main.min.js van het thema: dat zet
+  menu-items die niet passen achter de knop Menu.
+{%- endcomment -%}
+<div class="masthead">
+  <nav id="site-nav" class="greedy-nav" aria-label="Hoofdmenu">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.masthead_title | default: site.title }}</a>
+    <ul class="visible-links">
+      {%- for link in site.data.navigation.main %}
+      <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}"
+        {%- if page.url == link.url %} aria-current="page"
+        {%- elsif page.collection == "posts" and link.url == "/posts/" or page.collection == "projects" and link.url == "/projecten/" %} aria-current="true"{% endif -%}
+        >{{ link.title }}</a></li>
+      {%- endfor %}
+    </ul>
+    {%- if site.search == true %}
+    <button class="search__toggle" type="button" aria-label="Zoeken">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    </button>
+    {%- endif %}
+    <button class="greedy-nav__toggle hidden" type="button">Menu</button>
+    <ul class="hidden-links hidden"></ul>
+  </nav>
+</div>

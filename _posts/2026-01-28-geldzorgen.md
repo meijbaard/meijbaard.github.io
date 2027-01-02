@@ -1,5 +1,6 @@
 ---
 title: "Perspectief voor de toekomst: een mooie stap voor Baarn"
+description: "Over geldzorgen, armoede en BaarnSteun."
 date: 2026-01-28 16:30:00 +0100
 categories:
   - blog

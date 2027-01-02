@@ -1,0 +1,8 @@
+{%- comment -%}
+  Een datum in het Nederlands, zoals "27 juli 2026". Liquid kent alleen Engelse
+  maandnamen. Gebruik: include datum.html datum=post.date
+{%- endcomment -%}
+{%- assign maanden = "januari,februari,maart,april,mei,juni,juli,augustus,september,oktober,november,december" | split: "," -%}
+{%- assign maand = include.datum | date: "%-m" | minus: 1 -%}
+<time datetime="{{ include.datum | date: '%Y-%m-%d' }}">{{ include.datum | date: "%-d" }} {{ maanden[maand] }} {{ include.datum | date: "%Y" }}</time>
+{%- comment -%} Geen witruimte na de datum: er volgt vaak een komma. {%- endcomment -%}

@@ -6,7 +6,7 @@ author_profile: false
 layout: default
 ---
 
-<div class="content-wrapper">
+<div id="main" class="content-wrapper" role="main">
 
   <div class="news-page-header">
     <div>
@@ -75,13 +75,7 @@ layout: default
               {%- endif -%}
 
               <p class="news-meta">
-                <time datetime="{{ item.pubDate | escape }}">
-                  {%- if item.pubDate and item.pubDate != "" -%}
-                    {{ item.pubDate | date: "%-d-%-m-%Y" }}
-                  {%- else -%}
-                    Datum onbekend
-                  {%- endif -%}
-                </time>
+                {%- if item.pubDate and item.pubDate != "" -%}{% include datum.html datum=item.pubDate %}{%- else -%}Datum onbekend{%- endif -%}
                 {%- assign creator_size = item.creator | compact | size | default: 0 -%}
                 {%- if creator_size > 0 -%}
                   <span class="news-meta-sep">·</span> {{ item.creator | join: ", " | escape }}

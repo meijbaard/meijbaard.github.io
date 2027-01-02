@@ -1,5 +1,6 @@
 ---
 title: "Ruimte maken voor de toekomst van Baarn"
+description: "Over woningen voor jongeren en perspectief voor de mensen die het landschap beheren."
 date: 2026-02-04 16:30:00 +0200
 categories:
   - blog
@@ -9,7 +10,7 @@ tags:
   - boeren
   - landelijk gebied
 header:
-  image: /assets/images/teaser_landelijkgebied.webp
+  image: /assets/images/header_landelijkgebied.webp
   teaser: /assets/images/teaser_landelijkgebied.webp
 ---
 
