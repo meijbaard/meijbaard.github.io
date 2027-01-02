@@ -1,179 +1,120 @@
 ---
-layout: splash
-author_profile: false
+layout: default
 description: "Welkom op de website van Mark Eijbaard, wethouder in Woudenberg. Lees mijn persoonlijke reflecties op beleid, ontdek de achtergronden bij besluiten en ga de dialoog aan."
-header:
-  # Elke afbeelding in deze map wordt automatisch een slide in de hero-slideshow.
-  slideshow: /assets/slideshow/
-  overlay_color: "#22392c"
-  overlay_filter: 0.42
-  title: "Met een Woudenbergse blik..."
-  tagline: "Mijn gedachten over bestuur, beleid en de toekomst van Woudenberg."
-  actions:
-    - label: "Lees mijn blog"
-      url: "/posts/"
-      btn_class: "btn--primary"
-    - label: "In het nieuws"
-      url: "/inhetnieuws/"
-      btn_class: "btn--inverse"
 ---
+{%- assign nieuwste = site.posts.first -%}
+<div id="main" class="start" role="main">
 
-<div id="main" role="main">
-  <div class="archive">
-
-    <!-- ========================================
-         INTRODUCTIE
-         ======================================== -->
-    <div class="intro-section">
-      <p class="intro-text">Sinds juli 2026 ben ik <strong>wethouder in Woudenberg</strong>, met in mijn portefeuille onder meer het sociaal domein, afval en duurzaamheid en een vitaal platteland. Op deze website deel ik mijn reflecties en de achtergronden bij beleid &mdash; een <strong>persoonlijke en transparante blik</strong> op mijn werk als bestuurder.</p>
-      <p class="intro-text">Daarnaast bouw ik aan een <strong>werksysteem voor het openbaar bestuur</strong>: een financieel dashboard voor tien gemeenten, een eigen AI-commandoscherm en een werkwijze waarin AI het werk ondersteunt zonder de controle over te nemen. Wat ik daarvan leer, schrijf ik hier op &mdash; niet als adviseur van buiten, maar als bestuurder die het elke dag zelf gebruikt.</p>
+  <!-- Opening: foto met de kop in de lucht en twee matglazen vlakken.
+       Licht thema: het buitengebied. Donker thema: het Henschotermeer. -->
+  <section class="opening">
+    <picture>
+      <source srcset="{{ '/assets/slideshow/woudenberg_henschotermeer.webp' | relative_url }}" media="(prefers-color-scheme: dark)">
+      <img class="opening__foto" src="{{ '/assets/slideshow/woudenberg_buitengebied.webp' | relative_url }}" alt="Het landschap van Woudenberg onder een hoge wolkenlucht" width="1920" height="1440" fetchpriority="high">
+    </picture>
+    <div class="opening__inhoud">
+      <h1 id="page-title" class="opening__titel">Met een Woudenbergse blik</h1>
+      <div class="opening__vlakken">
+        <article class="glas glas--bericht">
+          <p class="glas__bij">Nieuwste bericht, {% include datum.html datum=nieuwste.date %}</p>
+          <h2 class="glas__titel">{{ nieuwste.title }}</h2>
+          <p class="glas__tekst">{% if nieuwste.description %}{{ nieuwste.description }}{% else %}{{ nieuwste.excerpt | markdownify | strip_html | strip | truncate: 200 }}{% endif %}</p>
+          <p class="glas__knop"><a href="{{ nieuwste.url | relative_url }}" class="btn btn--primary">Lees het bericht</a></p>
+        </article>
+        <section class="glas glas--wie" aria-label="Wie ik ben">
+          <div class="wie">
+            <img src="{{ '/assets/images/meijbaard.webp' | relative_url }}" alt="Portret van Mark Eijbaard" width="84" height="100">
+            <p>Ik ben Mark, sinds 2 juli 2026 wethouder in Woudenberg.</p>
+          </div>
+          <p class="glas__bij">In mijn portefeuille</p>
+          <ul class="portefeuille">
+            <li>Sociaal domein</li>
+            <li>Afval en duurzaamheid</li>
+            <li>Vitaal platteland</li>
+          </ul>
+        </section>
+      </div>
     </div>
+  </section>
 
-    <!-- ========================================
-         AUTEURSPROFIEL
-         ======================================== -->
-    <div class="home-author-card">
-      <img src="/assets/images/meijbaard.webp" alt="Mark Eijbaard" class="home-author-card__avatar">
-      <div class="home-author-card__content">
-        <p class="home-author-card__name">Mark Eijbaard</p>
-        <p class="home-author-card__bio">Wethouder Gemeente Woudenberg &mdash; Betrokken bestuurder met oog voor pragmatische en toekomstgerichte oplossingen.</p>
-        <div class="home-author-card__links">
-          <a href="/contact/" class="home-author-card__link">Contact</a>
-          <a href="https://www.linkedin.com/in/markeijbaard/" class="home-author-card__link" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://x.com/meijbaard" class="home-author-card__link" target="_blank" rel="noopener">X</a>
-          <a href="https://instagram.com/markvandegemeente" class="home-author-card__link" target="_blank" rel="noopener">Instagram</a>
+  <section class="sectie sectie--twee">
+    <div class="sectie__kop">
+      <h2 class="sectie__titel">Berichten</h2>
+      <p class="sectie__intro">Hier leg ik uit welke keuzes we maken en waarom, zodat besluiten beter te volgen zijn.</p>
+      <a href="{{ '/posts/' | relative_url }}" class="btn">Alle berichten</a>
+    </div>
+    <div class="rijen">
+      {% for post in site.posts offset:1 limit:4 %}{% include archive-single.html post=post beeld=false %}{% endfor %}
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="sectie">
+      <div class="sectie__kop sectie__kop--breed">
+        <div>
+          <h2 class="sectie__titel">Wat ik zelf bouw</h2>
+          <p class="sectie__intro">Ik maak ook software voor het openbaar bestuur, met hulp van AI. Niet als adviseur van buiten, maar als bestuurder die het elke dag gebruikt.</p>
         </div>
+        <a href="{{ '/projecten/' | relative_url }}" class="btn">Alle projecten</a>
+      </div>
+
+      <!-- Het label zegt of iets werk of privé is: blauw is werk, groenblauw is
+           privé, en het woord staat er altijd bij. -->
+      <div class="bouwsels">
+        <a href="{{ '/projects/begrotingsblik/' | relative_url }}" class="kaart kaart--groot">
+          <img src="{{ '/assets/images/dashboard_begrotingsblik.webp' | relative_url }}" alt="Startpagina van Begrotingsblik" width="1280" height="960" loading="lazy">
+          <span class="kaart__kop"><span class="kaart__naam">Begrotingsblik</span> <span class="zone zone--werk">Werk</span></span>
+          <span class="kaart__tekst">Grip op gemeentelijke financiën: begrotingen en jaarstukken van tien gemeenten, doorzoekbaar en vergelijkbaar.</span>
+        </a>
+        <a href="{{ '/projects/jarvis/' | relative_url }}" class="kaart">
+          <span class="kaart__kop"><span class="kaart__naam">Jarvis</span> <span class="zone zone--werk">Werk</span></span>
+          <span class="kaart__tekst">Mijn commandoscherm: acties, gevoelige dossiers en routines op één pagina.</span>
+        </a>
+        <a href="https://cbs.markeijbaard.nl" class="kaart">
+          <span class="kaart__kop"><span class="kaart__naam">Sociaal Dashboard</span> <span class="zone zone--werk">Werk</span></span>
+          <span class="kaart__tekst">CBS-cijfers per buurt op de kaart, voor Baarn en Woudenberg.</span>
+        </a>
+        <a href="https://verkiezingen.markeijbaard.nl" class="kaart">
+          <span class="kaart__kop"><span class="kaart__naam">Verkiezingsdashboard</span> <span class="zone zone--werk">Werk</span></span>
+          <span class="kaart__tekst">Zetels en stemgedrag per wijk in Baarn, vergeleken tussen jaren.</span>
+        </a>
+        <a href="https://spotconverter.markeijbaard.nl" class="kaart">
+          <span class="kaart__kop"><span class="kaart__naam">Spotconverter Pro</span> <span class="zone zone--prive">Privé</span></span>
+          <span class="kaart__tekst">Plak een bericht van treinspotters en zie de route en doorkomsttijden.</span>
+        </a>
       </div>
     </div>
+  </section>
 
-    <!-- ========================================
-         RECENTE BERICHTEN
-         ======================================== -->
-    <div class="home-section">
-      <span class="section-eyebrow">&#10022; Berichten</span>
-      <h2 class="archive__subtitle">Recente reflecties</h2>
-      <p class="section-subtitle">Mijn laatste gedachten over bestuur, beleid en het dagelijkse leven als wethouder.</p>
-
-      <div class="grid__wrapper">
-        {% for post in site.posts limit:3 %}
-          <div class="grid__item">
-            {% include archive-single.html type="grid" %}
-          </div>
-        {% endfor %}
+  <section class="sectie">
+    <div class="sectie__kop sectie__kop--breed">
+      <div>
+        <h2 class="sectie__titel">In het nieuws</h2>
+        <p class="sectie__intro">Wat regionale media over mijn werk schrijven, elke vier uur bijgewerkt.</p>
       </div>
+      <a href="{{ '/inhetnieuws/' | relative_url }}" class="btn">Al het nieuws</a>
+    </div>
+    <ul class="rijen">
+      {%- for item in site.data.news limit:3 %}
+      <li class="rij rij--nieuws">
+        <a class="rij__link" href="{{ item.link | default: '#' | escape }}" target="_blank" rel="noopener noreferrer">
+          <span class="rij__datum">{% if item.pubDate and item.pubDate != "" %}{% include datum.html datum=item.pubDate %}{% endif %}</span>
+          <span class="rij__titel">{{ item.title | default: 'Zonder titel' | escape }}</span>
+          <span class="rij__bron">{{ item.source_id | default: 'Nieuws' | escape }}</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
 
-      <div class="section-cta">
-        <a href="/posts/" class="btn btn--primary">Alle berichten &rarr;</a>
+  <section class="aanspreken">
+    <img src="{{ '/assets/slideshow/woudenberg_college_lachen.webp' | relative_url }}" alt="Het college van Woudenberg lachend op de trap van het gemeentehuis" width="1920" height="1280" loading="lazy">
+    <div class="aanspreken__inhoud">
+      <div class="aanspreken__vlak">
+        <h2 class="sectie__titel">Spreek mij gerust aan</h2>
+        <p>Heeft u een idee voor ons dorp, of maakt u zich ergens zorgen om? Dat kan op straat, in het Cultuurhuis of rond het gemeentehuis. En natuurlijk hier.</p>
+        <a href="{{ '/contact/' | relative_url }}" class="btn btn--primary">Stuur een bericht</a>
       </div>
     </div>
-
-    <!-- ========================================
-         OPEN DATA DASHBOARDS
-         ======================================== -->
-    <div class="home-section">
-      <span class="section-eyebrow">&#10022; Tools &amp; dashboards</span>
-      <h2 class="archive__subtitle">Transparantie door data</h2>
-      <p class="section-subtitle">Interactieve tools die complexe informatie toegankelijk maken. Begrotingsblik en Jarvis bouwde ik in Woudenberg met AI; het Sociaal Dashboard toont inmiddels Baarn én Woudenberg, en wat het label Baarn draagt stamt uit mijn periode daar.</p>
-
-      <div class="dashboard-grid">
-
-        <a href="/projects/begrotingsblik/" class="dashboard-card">
-          <div class="dashboard-card__preview">
-            <img src="/assets/images/dashboard_begrotingsblik.webp" alt="Begrotingsblik startpagina" loading="lazy">
-          </div>
-          <div class="dashboard-card__body">
-            <p class="dashboard-card__title">Begrotingsblik <span class="dashboard-card__badge">Nieuw</span></p>
-            <p class="dashboard-card__desc">Grip op gemeentelijke financiën: cijfers uit begrotingen en jaarstukken doorzoekbaar, vergelijkbaar en bevraagbaar — voor tien gemeenten in de regio.</p>
-            <span class="dashboard-card__link">Over Begrotingsblik <span class="dashboard-card__arrow">→</span></span>
-          </div>
-        </a>
-
-        <a href="/projects/jarvis/" class="dashboard-card">
-          <div class="dashboard-card__preview">
-            <img src="/assets/images/dashboard_jarvis.webp" alt="Jarvis commandoscherm (fictieve gegevens)" loading="lazy">
-          </div>
-          <div class="dashboard-card__body">
-            <p class="dashboard-card__title">Jarvis <span class="dashboard-card__badge">AI-werksysteem</span></p>
-            <p class="dashboard-card__desc">Mijn persoonlijke commandoscherm: acties, gevoelige dossiers en draaiende routines op één pagina, met een assistent die mijn kennisbank leest.</p>
-            <span class="dashboard-card__link">Over Jarvis <span class="dashboard-card__arrow">→</span></span>
-          </div>
-        </a>
-
-        <a href="/inhetnieuws/" class="dashboard-card">
-          <div class="dashboard-card__preview" style="display:flex; align-items:center; justify-content:center;">
-            <svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" fill="rgba(55,84,63,0.35)" viewBox="0 0 24 24"><path d="M4 4h16v2H4zm0 4h10v2H4zm0 4h16v2H4zm0 4h10v2H4z"/></svg>
-          </div>
-          <div class="dashboard-card__body">
-            <p class="dashboard-card__title">In het Nieuws</p>
-            <p class="dashboard-card__desc">Automatisch bijgehouden overzicht van regionale nieuwsartikelen over mijn werk als bestuurder. Elke 4 uur vernieuwd.</p>
-            <span class="dashboard-card__link">Bekijk nieuws <span class="dashboard-card__arrow">→</span></span>
-          </div>
-        </a>
-
-        <a href="https://cbs.markeijbaard.nl" class="dashboard-card" target="_blank" rel="noopener">
-          <div class="dashboard-card__preview">
-            <img src="/assets/images/dashboard_lokaal.webp" alt="Sociaal Dashboard met CBS-buurtcijfers" loading="lazy">
-          </div>
-          <div class="dashboard-card__body">
-            <p class="dashboard-card__title">Sociaal Dashboard <span class="dashboard-card__badge">Nieuw: Woudenberg</span></p>
-            <p class="dashboard-card__desc">CBS-kerncijfers per buurt op de kaart, voor Baarn én Woudenberg. Bevolking, woningmarkt, inkomen en voorzieningen — met de trend vanaf 2016.</p>
-            <span class="dashboard-card__link">Bekijk dashboard <span class="dashboard-card__arrow">→</span></span>
-          </div>
-        </a>
-
-        <a href="https://verkiezingen.markeijbaard.nl" class="dashboard-card" target="_blank" rel="noopener">
-          <div class="dashboard-card__preview">
-            <img src="/assets/images/dashboard_verkiezingen.webp" alt="Verkiezingsdashboard screenshot" loading="lazy">
-          </div>
-          <div class="dashboard-card__body">
-            <p class="dashboard-card__title">Verkiezingsdashboard <span class="dashboard-card__badge">Baarn</span></p>
-            <p class="dashboard-card__desc">Interactieve analyse van gemeenteraadsverkiezingen: zetelverdeling, stemgedrag per wijk en vergelijking tussen jaren.</p>
-            <span class="dashboard-card__link">Bekijk dashboard <span class="dashboard-card__arrow">→</span></span>
-          </div>
-        </a>
-
-        <a href="https://spotconverter.markeijbaard.nl" class="dashboard-card" target="_blank" rel="noopener">
-          <div class="dashboard-card__preview">
-            <img src="/assets/images/dashboard_spotconverter.webp" alt="Spotconverter Pro screenshot" loading="lazy">
-          </div>
-          <div class="dashboard-card__body">
-            <p class="dashboard-card__title">Spotconverter Pro <span class="dashboard-card__badge">Hobby</span></p>
-            <p class="dashboard-card__desc">Plak een WhatsApp-spotbericht van treinspotters en krijg direct de route, geschatte doorkomsttijden en materieelinfo terug.</p>
-            <span class="dashboard-card__link">Bekijk Spotconverter <span class="dashboard-card__arrow">→</span></span>
-          </div>
-        </a>
-
-      </div>
-
-      <div class="section-cta">
-        <a href="/projecten/" class="btn btn--primary">Alle projecten &rarr;</a>
-      </div>
-    </div>
-
-    <!-- ========================================
-         NIEUWS TEASER — donkere sectie
-         ======================================== -->
-    <div class="news-teaser home-section">
-      <span class="section-eyebrow">&#10022; Media</span>
-      <h2 class="archive__subtitle">Laatste nieuwsberichten</h2>
-      <p class="section-subtitle">Recent nieuws over mijn werk als wethouder, automatisch verzameld uit regionale media.</p>
-
-      <div class="news-teaser__grid">
-        {% for item in site.data.news limit:3 %}
-        <div class="news-teaser__item">
-          <span class="news-teaser__source">{{ item.source_id | default: 'Nieuws' }}</span>
-          <h4><a href="{{ item.link | default: '#' }}" target="_blank" rel="noopener noreferrer">{{ item.title | default: 'Zonder titel' | truncate: 90 }}</a></h4>
-          {% if item.pubDate and item.pubDate != "" %}
-          <span class="news-teaser__date">{{ item.pubDate | date: "%d %b %Y" }}</span>
-          {% endif %}
-        </div>
-        {% endfor %}
-      </div>
-
-      <div class="section-cta">
-        <a href="/inhetnieuws/" class="btn btn--primary">Alle nieuwsberichten &rarr;</a>
-      </div>
-    </div>
-
-  </div>
+  </section>
 </div>

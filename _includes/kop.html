@@ -1,0 +1,31 @@
+{%- comment -%} De kop op het leesvlak: weg terug, titel, datum en leestijd. {%- endcomment -%}
+<header class="kop">
+  {%- if page.collection == "posts" %}
+  <p class="kop__terug"><a href="{{ '/posts/' | relative_url }}">Berichten</a></p>
+  {%- elsif page.collection == "projects" %}
+  <p class="kop__terug"><a href="{{ '/projecten/' | relative_url }}">Projecten</a></p>
+  {%- endif %}
+  <h1 id="page-title" class="kop__titel" itemprop="headline">{{ page.header.title | default: page.pagetitle | default: page.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h1>
+  {%- if page.header.tagline %}
+  <p class="kop__intro">{{ page.header.tagline }}</p>
+  {%- elsif page.header.overlay_image and page.excerpt %}
+  <p class="kop__intro">{{ page.excerpt | markdownify | strip_html | strip }}</p>
+  {%- endif %}
+  {%- if page.collection == "posts" %}
+  {%- assign minuten = content | strip_html | number_of_words | divided_by: 200 | at_least: 1 %}
+  <p class="kop__meta">{% include datum.html datum=page.date %}, ongeveer {{ minuten }} {% if minuten == 1 %}minuut{% else %}minuten{% endif %} lezen</p>
+  {%- endif %}
+  {%- if page.last_modified_at %}
+  <p class="kop__meta">Bijgewerkt op {% include datum.html datum=page.last_modified_at %}</p>
+  {%- endif %}
+  {%- if page.header.caption %}
+  <p class="kop__meta">{% unless page.header.caption contains "foto:" %}Beeld: {% endunless %}{{ page.header.caption }}</p>
+  {%- endif %}
+  {%- if page.header.actions %}
+  <p class="knoppen">
+    {%- for action in page.header.actions %}
+    <a href="{{ action.url | relative_url }}" class="btn">{{ action.label }}</a>
+    {%- endfor %}
+  </p>
+  {%- endif %}
+</header>

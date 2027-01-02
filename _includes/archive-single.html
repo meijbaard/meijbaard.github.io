@@ -1,43 +1,27 @@
+{%- comment -%}
+  Eén regel in een lijst met berichten: datum, titel, samenvatting en een beeld.
+  Met beeld=false blijft de afbeelding weg (startpagina). De samenvatting is
+  `description` uit de front matter, en anders het begin van de tekst.
+{%- endcomment -%}
 {%- assign post = include.post | default: post -%}
-{%- assign type = include.type | default: "list" -%}
-
-{% if type == "grid" %}
-  {% comment %} Jouw werkende code voor de homepage. Deze blijft ongewijzigd. {% endcomment %}
-  <div class="archive__item">
-    <article class="archive__item-inner" itemscope itemtype="https://schema.org/CreativeWork">
-      {%- if post.header.teaser -%}
-        <div class="archive__item-teaser">
-          <img src="{{ post.header.teaser | relative_url }}" alt="{% if post.header.alt %}{{ post.header.alt }}{% else %}{{ post.title }}{% endif %}" loading="lazy">
-        </div>
-      {%- endif -%}
-      <div class="archive__item-body">
-        <h2 class="archive__item-title no_toc" itemprop="headline">
-          <a href="{{ post.url | relative_url }}" rel="permalink">{{ post.pagetitle | default: post.title }}</a>
-        </h2>
-        {%- if post.excerpt -%}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 160 }}</p>{%- endif -%}
-      </div>
-    </article>
-  </div>
-
-{% else %}
-  {% comment %} De gecorrigeerde en schone code voor de blogpagina. {% endcomment %}
-  <div class="list__item">
-    <article class="archive__item archive__item--list" itemscope itemtype="https://schema.org/CreativeWork">
-      {%- if post.header.teaser -%}
-        <div class="archive__item-teaser">
-          <a href="{{ post.url | relative_url }}" rel="permalink">
-            <img src="{{ post.header.teaser | relative_url }}" alt="{% if post.header.alt %}{{ post.header.alt }}{% else %}{{ post.title }}{% endif %}" loading="lazy">
-          </a>
-        </div>
-      {%- endif -%}
-      
-      <div class="archive__item-body">
-        <h2 class="archive__item-title no_toc" itemprop="headline">
-          <a href="{{ post.url | relative_url }}" rel="permalink">{{ post.pagetitle | default: post.title }}</a>
-        </h2>
-        {%- if post.excerpt -%}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 160 }}</p>{%- endif -%}
-      </div>
-
-    </article>
-  </div>
-{% endif %}
+{%- if post.description -%}
+  {%- assign samenvatting = post.description | strip_html -%}
+{%- else -%}
+  {%- assign samenvatting = post.excerpt | markdownify | strip_html | strip | truncate: 160 -%}
+{%- endif -%}
+<article class="rij list__item" itemscope itemtype="https://schema.org/CreativeWork">
+  <a class="rij__link" href="{{ post.url | relative_url }}" rel="permalink">
+    {%- if post.date %}
+    <span class="rij__datum">{% include datum.html datum=post.date %}</span>
+    {%- endif %}
+    <span class="rij__tekst">
+      <span class="rij__titel" itemprop="headline">{{ post.pagetitle | default: post.title }}</span>
+      {%- if samenvatting != "" %}
+      <span class="rij__samenvatting" itemprop="description">{{ samenvatting }}</span>
+      {%- endif %}
+    </span>
+    {%- if post.header.teaser and include.beeld != false %}
+    <img class="rij__beeld" src="{{ post.header.teaser | relative_url }}" alt="" loading="lazy">
+    {%- endif %}
+  </a>
+</article>

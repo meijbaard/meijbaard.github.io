@@ -1,5 +1,6 @@
 ---
 title: "Van een Baarnse naar een Woudenbergse blik"
+description: "Nieuwe laarzen, hetzelfde kompas: wat ik meeneem uit zestien jaar lokale politiek in Baarn."
 date: 2026-07-06 10:00:00 +0200
 categories:
   - blog

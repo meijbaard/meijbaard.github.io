@@ -6,12 +6,12 @@ categories:
 tags:
   - speech
 header:
-  image: /assets/images/bosjevanijsendijk.webp
-  caption: Het bordje bij de ingang
   teaser: /assets/images/bosjevanijsendijk.webp
 ---
 
 Geachte aanwezigen, mede-raadsleden, burgemeester, ambtenaren, pers, en in het bijzonder de familie Van IJsendijk – wat een eer om jullie hier allemaal te ontmoeten op deze bijzondere plek, het opnieuw gedoopte Bosje van IJsendijk!
+
+![Het bordje bij de ingang](/assets/images/bosjevanijsendijk.webp)
 
 Deze plek heeft voor mij persoonlijk een speciale betekenis. Ruim 41 jaar geleden, in 1983 om precies te zijn, zag ik hier het levenslicht in het ziekenhuis dat destijds op dit terrein stond. Het voelt bijzonder om nu, als wethouder, te werken aan de toekomst van een plek die zo verbonden is met mijn eigen geschiedenis.
 

@@ -1,5 +1,6 @@
 ---
 title: "Met een Woudenbergse Blik: Samen kom je verder!"
+description: "Vier ontmoetingen uit mijn eerste weken laten zien waar het in Woudenberg om draait: niet om abstracte systemen, maar om menselijke verbinding en een gezamenlijk resultaat."
 date: 2026-07-27 10:00:00 +0200
 categories:
   - blog

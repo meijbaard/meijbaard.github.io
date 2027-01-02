@@ -1,5 +1,6 @@
 ---
 title: Speech bij mijn installatie als wethouder van Woudenberg
+description: "De speech die ik uitsprak in de raadsvergadering waarin ik werd geïnstalleerd."
 date: 2026-07-02 21:00:00 +0200
 categories:
   - blog

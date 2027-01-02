@@ -17,24 +17,23 @@ Heeft u een vraag of opmerking? Vul dan onderstaand formulier in en ik neem zo s
   </div>
   <input type="hidden" id="form-loaded-at" name="form_loaded_at" value="">
 
-  <div style="margin-bottom: 15px;">
-    <label for="name">Naam:</label><br>
-    <input type="text" id="name" name="name" required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+  <div class="veld">
+    <label for="name">Naam:</label>
+    <input type="text" id="name" name="name" required>
   </div>
   
-  <div style="margin-bottom: 15px;">
-    <label for="email">E-mailadres:</label><br>
-    <input type="email" id="email" name="_replyto" required style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+  <div class="veld">
+    <label for="email">E-mailadres:</label>
+    <input type="email" id="email" name="_replyto" required>
   </div>
   
-  <div style="margin-bottom: 15px;">
-    <label for="message">Bericht:</label><br>
-    <textarea id="message" name="message" required rows="6" style="width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;"></textarea>
+  <div class="veld">
+    <label for="message">Bericht:</label>
+    <textarea id="message" name="message" required rows="6"></textarea>
   </div>
   
   <!-- CLOUDFLARE TURNSTILE WIDGET -->
   <div class="cf-turnstile" data-sitekey="0x4AAAAAAEFjtV-o7ev4_Mhu" data-language="nl"></div>
-  <br>
   
   <div>
     <button id="submit-button" type="submit" class="btn btn--primary">Verzenden</button>

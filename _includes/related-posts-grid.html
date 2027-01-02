@@ -1,40 +1,20 @@
 {% comment %}
-  Dit bestand zoekt naar posts met dezelfde tags als de huidige pagina
-  en toont ze in een visuele grid.
+  Zoekt berichten met dezelfde tags als de huidige pagina en toont er drie.
 {% endcomment %}
-
 {% assign related_posts = "" | split: "" %}
 {% for tag in page.tags %}
   {% for post in site.tags[tag] %}
-    {% unless related_posts contains post %}
+    {% unless related_posts contains post or post.url == page.url %}
       {% assign related_posts = related_posts | push: post %}
     {% endunless %}
   {% endfor %}
 {% endfor %}
 
 {% if related_posts.size > 0 %}
-  <h3 class="archive__subtitle">{{ site.data.ui-text[site.locale].related_label | default: "Gerelateerde inzichten" }}</h3>
-  <div class="grid__wrapper">
-    {% for post in related_posts limit:4 %}
-      {% if post.url != page.url %}
-        <div class="grid__item">
-          <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
-            {% if post.header.teaser %}
-              <div class="archive__item-teaser">
-                <a href="{{ post.url | relative_url }}" rel="permalink">
-                  <img src="{{ post.header.teaser | relative_url }}" alt="{% if post.header.alt %}{{ post.header.alt }}{% else %}{{ post.title }}{% endif %}" loading="lazy">
-                </a>
-              </div>
-            {% endif %}
-            <h4 class="archive__item-title" itemprop="headline">
-              <a href="{{ post.url | relative_url }}" rel="permalink">{{ post.pagetitle | default: post.title }}</a>
-            </h4>
-            {% if post.excerpt %}
-              <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 160 }}</p>
-            {% endif %}
-          </article>
-        </div>
-      {% endif %}
-    {% endfor %}
+<section class="verwant">
+  <h2 class="sectie__titel">{{ site.data.ui-text[site.locale].related_label | default: "Gerelateerde inzichten" }}</h2>
+  <div class="rijen">
+    {% for post in related_posts limit:3 %}{% include archive-single.html post=post %}{% endfor %}
   </div>
+</section>
 {% endif %}

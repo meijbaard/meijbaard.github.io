@@ -1,6 +1,6 @@
 ---
-title: "Blog"
-pagetitle: "Blog"
+title: "Berichten"
+pagetitle: "Berichten"
 permalink: /posts/
 layout: posts
 author_profile: true
