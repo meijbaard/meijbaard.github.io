@@ -9,7 +9,7 @@ De website is gebouwd om een transparante en persoonlijke blik te geven op het w
 De belangrijkste onderdelen van de site zijn:
 
 * **Blog:** Persoonlijke artikelen en reflecties over lokaal bestuur, beleidskeuzes en de toekomst van Woudenberg.
-* **Projecten:** **Begrotingsblik** (financieel dashboard voor tien gemeenten, begrotingsblik.nl), **Jarvis** (persoonlijk AI-commandoscherm) en de open-source dashboards uit de Baarnse periode: **Spotconverter Pro**, het **Verkiezingsdashboard** en een dashboard met lokale **CBS-data**.
+* **Projecten:** **Begrotingsblik** (financieel dashboard voor tien gemeenten, begrotingsblik.nl) en de open-source dashboards uit de Baarnse periode: **Spotconverter Pro**, het **Verkiezingsdashboard** en een dashboard met lokale **CBS-data**.
 * **Nieuwsarchief:** Een overzicht van media-artikelen waarin het werk als wethouder wordt belicht.
 
 ## Technische details 👨‍💻

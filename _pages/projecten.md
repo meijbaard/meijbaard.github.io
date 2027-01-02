@@ -3,7 +3,7 @@ title: "Projecten"
 pagetitle: "Mijn Projecten"
 permalink: /projecten/
 layout: splash
-description: "Een overzicht van mijn projecten: Begrotingsblik, het AI-werksysteem Jarvis, open-data dashboards en beleidsinitiatieven uit Woudenberg en Baarn."
+description: "Een overzicht van mijn projecten: Begrotingsblik, open-data dashboards en beleidsinitiatieven uit Woudenberg en Baarn."
 header:
   overlay_image: /assets/images/woudenberg_gemeentehuis.webp
   caption: "Het gemeentehuis van Woudenberg"
@@ -16,13 +16,6 @@ feature_row:
     title: "Begrotingsblik"
     excerpt: "Grip op gemeentelijke financiën: de cijfers uit begrotingen en jaarstukken doorzoekbaar, vergelijkbaar en bevraagbaar — voor tien gemeenten in de regio. Gebouwd met AI."
     url: "/projects/begrotingsblik/"
-    btn_label: "Lees verder"
-    btn_class: "btn--primary"
-  - image_path: /assets/images/teaser_jarvis.webp
-    alt: "Jarvis commandoscherm"
-    title: "Jarvis"
-    excerpt: "Mijn persoonlijke commandoscherm: acties, gevoelige dossiers en de routines van mijn AI-werksysteem op één pagina, met een assistent die mijn kennisbank leest."
-    url: "/projects/jarvis/"
     btn_label: "Lees verder"
     btn_class: "btn--primary"
   - image_path: /assets/images/dashboard_lokaal.webp
@@ -41,6 +34,6 @@ feature_row:
     btn_class: "btn--primary"
 ---
 
-Hieronder vind je een selectie van projecten waar ik als bestuurder nauw bij betrokken ben of ben geweest — uit Woudenberg én uit mijn Baarnse periode. Van een financieel dashboard voor gemeenten tot een persoonlijk AI-werksysteem en beleidsinitiatieven in het buitengebied.
+Hieronder vind je een selectie van projecten waar ik als bestuurder nauw bij betrokken ben of ben geweest — uit Woudenberg én uit mijn Baarnse periode. Van een financieel dashboard voor gemeenten tot beleidsinitiatieven in het buitengebied.
 
 {% include feature_row %}
