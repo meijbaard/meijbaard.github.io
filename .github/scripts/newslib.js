@@ -213,7 +213,9 @@ function cleanText(text) {
 function removeBrandSuffix(title) {
   if (!title) return "";
   // Knipt " - Krantnaam" van het einde (door Google Nieuws toegevoegd).
-  return title.replace(/\s+[-–|]\s+[^-–|]{2,60}$/, "").trim() || title.trim();
+  // Een streepje dat aan een woord vastzit ("De Gooi- en Eemlander") hoort bij
+  // de krantnaam en is geen scheidingsteken.
+  return title.replace(/\s+[-–|]\s+(?:[^-–|]|(?<=\S)[-–]){2,60}$/, "").trim() || title.trim();
 }
 
 function getDedupKey(title) {
@@ -225,6 +227,16 @@ function getDedupKey(title) {
     .replace(/[^a-z0-9 ]/g, "")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+/** Kiest bij dubbele artikelen het exemplaar met de meeste informatie. */
+function richest(a, b) {
+  const score = (x) =>
+    (x.match === "archive" ? 8 : 0) +
+    (x.description ? 4 : 0) +
+    (x.image_url ? 2 : 0) +
+    (/news\.google\./.test(x.link || "") ? 0 : 1);
+  return score(b) > score(a) ? b : a;
 }
 
 function getDomain(urlStr) {
@@ -586,6 +598,7 @@ module.exports = {
   cleanText,
   removeBrandSuffix,
   getDedupKey,
+  richest,
   getDomain,
   getImageUrl,
   toIso,

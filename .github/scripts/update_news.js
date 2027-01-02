@@ -42,7 +42,8 @@ async function main() {
         delete a.creator;
       }
       if (!a.match) a.match = "archive"; // gesaneerd archief is al gevalideerd
-      unique.set(lib.getDedupKey(a.title), a);
+      const key = lib.getDedupKey(a.title);
+      unique.set(key, unique.has(key) ? lib.richest(unique.get(key), a) : a);
     }
     console.log(`=> Bestaand archief: ${unique.size} artikelen.`);
   }

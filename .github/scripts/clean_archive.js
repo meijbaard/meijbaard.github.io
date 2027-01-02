@@ -40,10 +40,7 @@ async function main() {
     }
     const key = lib.getDedupKey(a.title);
     const prev = unique.get(key);
-    // Voorkeur voor het rijkste exemplaar (afbeelding/beschrijving aanwezig)
-    if (!prev || (!prev.image_url && a.image_url) || (!prev.description && a.description)) {
-      unique.set(key, a);
-    }
+    unique.set(key, prev ? lib.richest(prev, a) : a);
   }
   const articles = Array.from(unique.values());
   console.log(`Na ontdubbeling: ${articles.length} artikelen.`);
