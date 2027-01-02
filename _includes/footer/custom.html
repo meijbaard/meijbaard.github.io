@@ -3,7 +3,7 @@
 
 <!-- Toevoeging voor News Dashboard -->
 {% if page.permalink == '/inhetnieuws/' %}
-  <script src="/assets/js/inhetnieuws.js"></script>
+  <script src="/assets/js/inhetnieuws.js?v={{ site.time | date: "%s" }}"></script>
 {% endif %}
 
 <script>

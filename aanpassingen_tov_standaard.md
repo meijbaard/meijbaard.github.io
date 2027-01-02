@@ -20,6 +20,8 @@ Deze bestanden vervangen de versie van het thema. Een thema-update raakt ze niet
 
 Eigen onderdelen, dus zonder tegenhanger in het thema: `_includes/datum.html` (Nederlandse datum), `foto.html`, `kop.html` en `inhoudsopgave.html` (verschijnt vanaf drie tussenkoppen).
 
+`_includes/kopregels.html` laadt `head.html` van het thema en zet een versienummer achter `main.css`, zodat browsers na elke publicatie de nieuwe opmaak ophalen. Ook `inhetnieuws.css` en `inhetnieuws.js` hebben zo'n nummer.
+
 De startpagina is `index.html` zelf. Het nieuwste bericht, de vier berichten daarna en het nieuws komen er automatisch in.
 
 ---

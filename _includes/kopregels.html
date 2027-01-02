@@ -1,0 +1,9 @@
+{%- comment -%}
+  head.html van het thema, met een versienummer achter main.css. De server laat
+  browsers css en js een week bewaren; zonder nieuw adres zien terugkerende
+  bezoekers na een publicatie zo lang de oude opmaak.
+{%- endcomment -%}
+{%- capture kopregels %}{% include head.html %}{% endcapture -%}
+{%- assign versie = site.time | date: "%s" -%}
+{%- assign met_versie = "/assets/css/main.css?v=" | append: versie -%}
+{{ kopregels | replace: "/assets/css/main.css", met_versie }}
